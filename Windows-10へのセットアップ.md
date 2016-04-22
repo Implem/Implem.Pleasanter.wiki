@@ -28,4 +28,18 @@ Windows 10へセットアップするには下記の手順を実施します。
 3.以下にParameters.jsonが作成されるので、saのパスワードをセット。  
 C:\inetpub\wwwroot\pleasanter\App_Data\Definitions\parameters.json    
 4.SetupDatabase.batを管理者として実行。    
-5.http://localhost/pleasanter　を開く。    
+<5.http://localhost/pleasanter　を開く。 style=color:red>   
+
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       |        This |     This     |
+| column     |      column |    column    |
+| will       |        will |     will     |
+| be         |          be |      be      |
+| left       |       right |    center    |
+| aligned    |     aligned |   aligned    |
+
+*   A list item with a blockquote:
+
+    > This is a blockquote
+    > inside a list item.
