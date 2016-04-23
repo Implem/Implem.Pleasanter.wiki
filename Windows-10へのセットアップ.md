@@ -23,7 +23,7 @@ Windows 10へセットアップするには下記の手順を実施します。
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=39277>
 
 ## プリザンターのダウンロード
-1.下記のサイトからzipファイルをダウンロードします。
+1.下記のサイトからzipファイルをダウンロードします。  
 <http://pleasanter.org/>
 
 ## プリザンターのインストール及び設定
