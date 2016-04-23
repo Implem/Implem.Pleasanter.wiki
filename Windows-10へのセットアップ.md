@@ -1,7 +1,7 @@
 #概要
 Windows 10へセットアップするには下記の手順を実施します。  
 
-## 事前準備
+## 前提となるソフトウェアのインストール及び設定
 1.コントロールパネル-「Windowsの機能の有効化または無効化」からインストール  
 * 　ASP.NET 4.6(要求のフィルタリングも有効化された)  
 * 　.NET 拡張機能 3.5  
@@ -21,8 +21,11 @@ Windows 10へセットアップするには下記の手順を実施します。
   
 3.web deploy 3.5  
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=39277>
-  
-## Implemの導入
+
+## プリザンターのダウンロード
+http://pleasanter.org/
+
+## プリザンターのインストール及び設定
 1.zipを解凍。  
 2.SetupWebsite.batを管理者として実行。  
 3.以下にParameters.jsonが作成されるので、saのパスワードをセット。  
