@@ -28,3 +28,5 @@
 1.
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933923/6dc4bbc8-0eda-11e6-8e58-41d55fdaf8ad.png)
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933943/301de50a-0edb-11e6-97d9-b69a384c5e07.png)
+  
+TCP/IPも設定する。
