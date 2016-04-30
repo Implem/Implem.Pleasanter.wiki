@@ -47,3 +47,5 @@ C:\inetpub\wwwroot\pleasanter\App_Data\Definitions\parameters.json
 
     > This is a blockquote
     > inside a list item.
+
+![image](https://cloud.githubusercontent.com/assets/17098267/14933722/4d89bce8-0ed3-11e6-9251-357adf29324b.png)
