@@ -1,5 +1,5 @@
 # SQL Server 2014のインストール
-1.
+1.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックします。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933861/9cf7ad22-0ed7-11e6-921b-8d43a5870952.png)
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933865/a915b1e4-0ed7-11e6-9391-4cc6d9888227.png)
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933866/b2a42a10-0ed7-11e6-8570-24769e413998.png)
