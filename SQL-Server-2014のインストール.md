@@ -1,0 +1,10 @@
+# SQL Server 2014のインストール
+1.
+![image](https://cloud.githubusercontent.com/assets/17098267/14933861/9cf7ad22-0ed7-11e6-921b-8d43a5870952.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933865/a915b1e4-0ed7-11e6-9391-4cc6d9888227.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933866/b2a42a10-0ed7-11e6-8570-24769e413998.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933868/bee8b3ae-0ed7-11e6-80d0-1a290dcd2535.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933871/c8f31a1a-0ed7-11e6-8e7f-8a5cfb840367.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933873/d41a78e8-0ed7-11e6-9a99-ace4d6f356aa.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933875/e3844c46-0ed7-11e6-9460-4b5dcb3f5866.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933877/edc42d70-0ed7-11e6-90e4-2fb4f676aace.png)
