@@ -3,7 +3,7 @@ Windows 10へセットアップするには下記の手順を実施します。
 
 ## 前提となるソフトウェアのインストール及び設定
 - [Windowsの機能の有効化](../wiki/Windowsの機能の有効化)
-- [SQL Server 2014のインストールおよび設定](../wiki/SQL Server 2014のインストール)
+- [SQL Server 2014のインストールおよび設定](../wiki/SQL Server 2014のインストール及び設定)
 - [web deploy 3.5のインストール](../wiki/web deploy 3.5のインストール)
 
 ## プリザンターのインストール及び設定
