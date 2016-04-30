@@ -7,5 +7,4 @@
 - [Microsoft Azureへのホスト](../wiki/Microsoft-Azureへのホスト)
 
 #操作方法
-
-編集テスト  須原
+- [サイトの新規作成](../wiki/サイトの新規作成)
