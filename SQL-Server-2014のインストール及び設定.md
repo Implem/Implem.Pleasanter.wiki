@@ -1,11 +1,11 @@
 # SQL Server 2014のインストール及び設定
-SQL Server 2014のダウンロード
-SQL Server 2014のインストール
-SQL Server 2014の設定
+1. [SQL Server 2014のダウンロード](#section1)  
+2. [SQL Server 2014のインストール](#section2)  
+3. [SQL Server 2014の設定](#section3)  
 
-## SQL Server 2014のダウンロード
+## SQL Server 2014のダウンロード<a name="section1">
 
-## SQL Server 2014のインストール
+## SQL Server 2014のインストール<a name="section2">
 1.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933861/9cf7ad22-0ed7-11e6-921b-8d43a5870952.png)
   
@@ -31,7 +31,7 @@ SQL Server 2014の設定
 7.正常にインストールされていることを確認し、「閉じる」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933877/edc42d70-0ed7-11e6-90e4-2fb4f676aace.png)
 
-## SQL Server 2014の設定
+## SQL Server 2014の設定<a name="section3">
 1.
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933923/6dc4bbc8-0eda-11e6-8e58-41d55fdaf8ad.png)
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933943/301de50a-0edb-11e6-97d9-b69a384c5e07.png)
