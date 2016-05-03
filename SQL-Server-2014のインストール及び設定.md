@@ -4,6 +4,15 @@
 3. [SQL Server 2014の設定](#section3)  
 
 ## SQL Server 2014のダウンロード<a name="section1">
+1.以下のURLにアクセスし、「ダウンロード」ボタンをクリックして下さい。　　
+<http://www.microsoft.com/ja-jp/download/details.aspx?id=42299>
+![image](https://cloud.githubusercontent.com/assets/17098267/14980331/bf0c4b38-1162-11e6-802d-4cf118cd1e12.png)
+  
+2.「ExpressAdv 64BIT\SQLEXPRADV_x64_JPN.exe」にチェックを付け、「次へ」ボタンをクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/14980337/c70b12b0-1162-11e6-8c3f-87e404ca637f.png)
+  
+3.ダウンロードが開始されます。
+![image](https://cloud.githubusercontent.com/assets/17098267/14980340/ca519124-1162-11e6-83a1-f56d66bb6e57.png)
 
 ## SQL Server 2014のインストール<a name="section2">
 1.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
