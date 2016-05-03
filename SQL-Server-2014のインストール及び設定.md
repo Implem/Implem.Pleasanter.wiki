@@ -41,8 +41,20 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933877/edc42d70-0ed7-11e6-90e4-2fb4f676aace.png)
 
 ## SQL Server 2014の設定<a name="section3">
-1.
+* 「sa」ユーザーのパスワードの設定
+* TCP/IPの有効化
+
+### 「sa」ユーザーのパスワードの設定
+1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014」-「SQL Server 2014 Management Studio」を起動して下さい。
+  
+2.「認証(A)」にて「SQL Server 認証」を選択し、saのパスワードを入力して下さい。
+その後、「接続(C)」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933923/6dc4bbc8-0eda-11e6-8e58-41d55fdaf8ad.png)
+  
+3.「オブジェクト エクスプローラー」にて、「セキュリティ」-「ログイン」-「sa」を右クリックし、「プロパティ(R)」をクリックして下さい。
+  
+4.「sa」ユーザーのパスワードを入力し、「OK」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933943/301de50a-0edb-11e6-97d9-b69a384c5e07.png)
   
+### TCP/IPの有効化
 TCP/IPも設定する。
