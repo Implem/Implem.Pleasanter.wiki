@@ -3,6 +3,15 @@
 1. [web deploy 3.5のインストール](#section2)
 
 ## web deploy 3.5のダウンロード<a name="section1">
+1.以下のURLにアクセスし、「ダウンロード」ボタンをクリックして下さい。  
+<https://www.microsoft.com/ja-jp/download/details.aspx?id=39277>
+![image](https://cloud.githubusercontent.com/assets/17098267/14981650/ab96a388-116b-11e6-98e7-80a9138fbe48.png)
+  
+2.「WebDeploy_amd64_ja-JP.msi」にチェックを付け、「次へ」ボタンをクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/14981655/b0c5a480-116b-11e6-879b-5641ff13f791.png)
+  
+3.ダウンロードが開始されます。
+![image](https://cloud.githubusercontent.com/assets/17098267/14981658/b695d63c-116b-11e6-935d-a937d05efc26.png)
 
 ## web deploy 3.5のインストール<a name="section2">
 1.「次へ(N)」ボタンをクリックして下さい。
