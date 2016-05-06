@@ -57,4 +57,14 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933943/301de50a-0edb-11e6-97d9-b69a384c5e07.png)
   
 ### TCP/IPの有効化<a name="section3.2">
-TCP/IPも設定する。
+1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014」-「SQL Server 2014 構成マネージャー」を起動して下さい。
+  
+2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択する。そして、右ペインにて「TCP/IP」を右クリックし、「プロパティ(R)」をクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/15072542/6c608b1a-13ce-11e6-9497-e449234cb3d2.png)
+  
+3.「プロトコル」タブの「有効」のプルダウンにて「はい」を選択し、「OK」ボタンをクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/15072549/766c42d4-13ce-11e6-9fef-5476461c1550.png)
+  
+4.左ペインにて「SQL Serverのサービス」を選択する。そして、右ペインにて「SQL Server(MSSQLSERVER)」を選択し、「再起動(T)」をクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/15072556/800af61e-13ce-11e6-9205-ebe2df222241.png)
+
