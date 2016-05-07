@@ -11,12 +11,12 @@
 
 5.「サーバの選択」画面が表示されるので対象サーバを選択し「次へ(N)」ボタンをクリックして下さい。
 ![ws000003](https://cloud.githubusercontent.com/assets/12204265/15094851/f32c3612-14eb-11e6-85dc-3039e83d92c7.PNG)
-![ws000005](https://cloud.githubusercontent.com/assets/12204265/15094783/85c34602-14ea-11e6-8090-4fab687ec0a0.PNG)
 
 6.「サーバの役割の選択」画面が表示されるので「Webサーバ(IIS)」にチェックを入れて下さい。
 ![ws000006](https://cloud.githubusercontent.com/assets/12204265/15094784/85ec27b6-14ea-11e6-903f-ae5e82ce0850.PNG)
 
 7.「Webサーバ(IIS)に必要な機能を追加しますか？」画面が表示されるので「機能の追加」ボタンをクリックして下さい。
+![ws000005](https://cloud.githubusercontent.com/assets/12204265/15094783/85c34602-14ea-11e6-8090-4fab687ec0a0.PNG)
 ![ws000007](https://cloud.githubusercontent.com/assets/12204265/15094786/86101658-14ea-11e6-9411-d6240d46de19.PNG)
 
 8.「Webサーバ(IIS)」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。
