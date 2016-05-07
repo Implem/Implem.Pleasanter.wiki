@@ -24,9 +24,9 @@
 
 9.「機能の選択」画面が表示されるので「.NET Framework 3.5 Features」にチェックを入れ「次へ(N)」ボタンをクリックして下さい。
 ![ws000007](https://cloud.githubusercontent.com/assets/12204265/15094786/86101658-14ea-11e6-9411-d6240d46de19.PNG)  
-![ws000009](https://cloud.githubusercontent.com/assets/12204265/15094790/8613f638-14ea-11e6-8e17-8cbfcd16aa68.PNG)
 
 10.「役割サービスの選択」画面が表示されるので「アプリケーション開発」配下の「ASP.NET 4.5」にチェックを入れて下さい。  
+![ws000009](https://cloud.githubusercontent.com/assets/12204265/15094790/8613f638-14ea-11e6-8e17-8cbfcd16aa68.PNG)
 ![ws000010](https://cloud.githubusercontent.com/assets/12204265/15094787/8610b0d6-14ea-11e6-88bb-4887876ede72.PNG)
 
 11.「ASP.NET 4.5に必要な機能を追加しますか？」画面が表示されるので「機能の追加」ボタンをクリックして下さい。  
