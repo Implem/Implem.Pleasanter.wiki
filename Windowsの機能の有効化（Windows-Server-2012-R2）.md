@@ -35,7 +35,11 @@
 
 13.「ASP.NET 4.5」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
 ![ws000011](https://cloud.githubusercontent.com/assets/12204265/15094789/86116d64-14ea-11e6-82d9-281aaa0dd3e8.PNG)
-![ws000012](https://cloud.githubusercontent.com/assets/12204265/15094788/8610afbe-14ea-11e6-9d2e-def393b331e4.PNG)
 
 14.「インストールオプションの確認」画面が表示されるので「インストール(I)」ボタンをクリックして下さい。  
+![ws000012](https://cloud.githubusercontent.com/assets/12204265/15094788/8610afbe-14ea-11e6-9d2e-def393b331e4.PNG)
+
+15.インストールの完了を待ちます。
 ![ws000013](https://cloud.githubusercontent.com/assets/12204265/15094791/863c65f0-14ea-11e6-981a-2f75e080516a.PNG)
+
+16.インストールの完了後、「閉じる」ボタンをクリックしてください。本手順は完了です。
