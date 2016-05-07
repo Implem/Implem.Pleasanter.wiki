@@ -1,9 +1,9 @@
-# SQL Server 2014のインストール及び設定
-1. [SQL Server 2014のダウンロード](#section1)  
-2. [SQL Server 2014のインストール](#section2)  
-3. [SQL Server 2014の設定](#section3)  
+# SQL Server 2014 Expressのインストール及び設定
+1. [SQL Server 2014 Expressのダウンロード](#section1)  
+2. [SQL Server 2014 Expressのインストール](#section2)  
+3. [SQL Server 2014 Expressの設定](#section3)  
 
-## SQL Server 2014のダウンロード<a name="section1">
+## SQL Server 2014 Expressのダウンロード<a name="section1">
 1.以下のURLにアクセスし、「ダウンロード」ボタンをクリックして下さい。　　
 <http://www.microsoft.com/ja-jp/download/details.aspx?id=42299>
 ![image](https://cloud.githubusercontent.com/assets/17098267/14980331/bf0c4b38-1162-11e6-802d-4cf118cd1e12.png)
@@ -14,7 +14,7 @@
 3.ダウンロードが開始されます。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14980340/ca519124-1162-11e6-83a1-f56d66bb6e57.png)
 
-## SQL Server 2014のインストール<a name="section2">
+## SQL Server 2014 Expressのインストール<a name="section2">
 1.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933861/9cf7ad22-0ed7-11e6-921b-8d43a5870952.png)
   
@@ -40,12 +40,12 @@
 7.正常にインストールされていることを確認し、「閉じる」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933877/edc42d70-0ed7-11e6-90e4-2fb4f676aace.png)
 
-## SQL Server 2014の設定<a name="section3">
+## SQL Server 2014 Expressの設定<a name="section3">
 * [「sa」ユーザーのパスワードの設定](#section3.1)
 * [TCP/IPの有効化](#section3.2)
 
 ### 「sa」ユーザーのパスワードの設定<a name="section3.1">
-1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014」-「SQL Server 2014 Management Studio」を起動して下さい。
+1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014 Express」-「SQL Server 2014 Express Management Studio」を起動して下さい。
   
 2.「認証(A)」にて「SQL Server 認証」を選択し、saのパスワードを入力して下さい。
 その後、「接続(C)」ボタンをクリックして下さい。  
@@ -57,7 +57,7 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933943/301de50a-0edb-11e6-97d9-b69a384c5e07.png)
   
 ### TCP/IPの有効化<a name="section3.2">
-1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014」-「SQL Server 2014 構成マネージャー」を起動して下さい。
+1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014 Express」-「SQL Server 2014 Express 構成マネージャー」を起動して下さい。
   
 2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択する。そして、右ペインにて「TCP/IP」を右クリックし、「プロパティ(R)」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/15072542/6c608b1a-13ce-11e6-9497-e449234cb3d2.png)
