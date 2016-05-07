@@ -15,29 +15,32 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14980340/ca519124-1162-11e6-83a1-f56d66bb6e57.png)
 
 ## SQL Server 2014 Expressのインストール<a name="section2">
-1.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
-![image](https://cloud.githubusercontent.com/assets/17098267/14933861/9cf7ad22-0ed7-11e6-921b-8d43a5870952.png)
+1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックして下さい。
+![image](https://cloud.githubusercontent.com/assets/17098267/15091911/d9f386bc-1493-11e6-9359-7e7fb0a9ea59.png)
   
-2.「次へ(N)>」ボタンをクリックして下さい。
+2.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
+![image](https://cloud.githubusercontent.com/assets/17098267/15091904/b1997960-1493-11e6-952c-ef8533dcf31a.png)
+  
+3.「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933865/a915b1e4-0ed7-11e6-9391-4cc6d9888227.png)
   
-3.以下の項目にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
+4.以下の項目にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
 * 「インスタンス機能」-「データベース エンジンサービス」
 * 「共有機能」-「管理ツール-基本」-「管理ツール-完全」
   
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933866/b2a42a10-0ed7-11e6-8570-24769e413998.png)
   
-4.「既定のインスタンス(D)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
+5.「既定のインスタンス(D)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933868/bee8b3ae-0ed7-11e6-80d0-1a290dcd2535.png)
   
-5.「次へ(N)>」ボタンをクリックして下さい。
+6.「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933871/c8f31a1a-0ed7-11e6-8e7f-8a5cfb840367.png)
   
-6.「混交モード(M)(SQL Server認証とWindows認証)」にチェックを付け、任意のパスワードを設定して下さい。  
+7.「混交モード(M)(SQL Server認証とWindows認証)」にチェックを付け、任意のパスワードを設定して下さい。  
 その後、「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933875/e3844c46-0ed7-11e6-9460-4b5dcb3f5866.png)
   
-7.正常にインストールされていることを確認し、「閉じる」ボタンをクリックして下さい。
+8.正常にインストールされていることを確認し、「閉じる」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933877/edc42d70-0ed7-11e6-90e4-2fb4f676aace.png)
 
 ## SQL Server 2014 Expressの設定<a name="section3">
