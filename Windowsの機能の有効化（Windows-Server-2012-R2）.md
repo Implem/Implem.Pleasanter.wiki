@@ -20,6 +20,7 @@
 ![ws000007](https://cloud.githubusercontent.com/assets/12204265/15094786/86101658-14ea-11e6-9411-d6240d46de19.PNG)
 
 8.「Webサーバ(IIS)」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
+![ws000006](https://cloud.githubusercontent.com/assets/12204265/15094864/72af2f0c-14ec-11e6-8c6a-ca8bb4f10b22.PNG)
 ![ws000008](https://cloud.githubusercontent.com/assets/12204265/15094785/86103476-14ea-11e6-85aa-028628d82ed1.PNG)
 
 9.「機能の選択」画面が表示されるので「.NET Framework 3.5 Features」にチェックを入れ「次へ(N)」ボタンをクリックして下さい。  
