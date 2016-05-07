@@ -20,20 +20,22 @@
 
 8.「Webサーバ(IIS)」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
 ![ws000006](https://cloud.githubusercontent.com/assets/12204265/15094864/72af2f0c-14ec-11e6-8c6a-ca8bb4f10b22.PNG)
-![ws000008](https://cloud.githubusercontent.com/assets/12204265/15094785/86103476-14ea-11e6-85aa-028628d82ed1.PNG)
 
 9.「機能の選択」画面が表示されるので「.NET Framework 3.5 Features」にチェックを入れ「次へ(N)」ボタンをクリックして下さい。
 ![ws000007](https://cloud.githubusercontent.com/assets/12204265/15094786/86101658-14ea-11e6-9411-d6240d46de19.PNG)  
 
-10.「役割サービスの選択」画面が表示されるので「アプリケーション開発」配下の「ASP.NET 4.5」にチェックを入れて下さい。  
+10.「Webサーバの役割(IIS)」画面が表示されるので「次へ(N)」ボタンをクリックして下さい。  
+![ws000008](https://cloud.githubusercontent.com/assets/12204265/15094785/86103476-14ea-11e6-85aa-028628d82ed1.PNG)
+
+11.「役割サービスの選択」画面が表示されるので「アプリケーション開発」配下の「ASP.NET 4.5」にチェックを入れて下さい。  
 ![ws000009](https://cloud.githubusercontent.com/assets/12204265/15094790/8613f638-14ea-11e6-8e17-8cbfcd16aa68.PNG)
 
-11.「ASP.NET 4.5に必要な機能を追加しますか？」画面が表示されるので「機能の追加」ボタンをクリックして下さい。  
+12.「ASP.NET 4.5に必要な機能を追加しますか？」画面が表示されるので「機能の追加」ボタンをクリックして下さい。  
 ![ws000010](https://cloud.githubusercontent.com/assets/12204265/15094787/8610b0d6-14ea-11e6-88bb-4887876ede72.PNG)
 
-12.「ASP.NET 4.5」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
+13.「ASP.NET 4.5」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
 ![ws000011](https://cloud.githubusercontent.com/assets/12204265/15094789/86116d64-14ea-11e6-82d9-281aaa0dd3e8.PNG)
 ![ws000012](https://cloud.githubusercontent.com/assets/12204265/15094788/8610afbe-14ea-11e6-9d2e-def393b331e4.PNG)
 
-13.「インストールオプションの確認」画面が表示されるので「インストール(I)」ボタンをクリックして下さい。  
+14.「インストールオプションの確認」画面が表示されるので「インストール(I)」ボタンをクリックして下さい。  
 ![ws000013](https://cloud.githubusercontent.com/assets/12204265/15094791/863c65f0-14ea-11e6-981a-2f75e080516a.PNG)
