@@ -47,8 +47,7 @@
 ### 「sa」ユーザーのパスワードの設定<a name="section3.1">
 1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014 Express」-「SQL Server 2014 Express Management Studio」を起動して下さい。
   
-2.「認証(A)」にて「SQL Server 認証」を選択し、saのパスワードを入力して下さい。
-その後、「接続(C)」ボタンをクリックして下さい。  
+2.「認証(A)」にて「SQL Server 認証」を選択し、saのパスワードを入力して下さい。その後、「接続(C)」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933923/6dc4bbc8-0eda-11e6-8e58-41d55fdaf8ad.png)
   
 3.「オブジェクト エクスプローラー」にて、「セキュリティ」-「ログイン」-「sa」を右クリックし、「プロパティ(R)」をクリックして下さい。
