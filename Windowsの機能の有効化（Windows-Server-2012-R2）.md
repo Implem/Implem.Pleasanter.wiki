@@ -10,6 +10,7 @@
 ![ws000002](https://cloud.githubusercontent.com/assets/12204265/15094776/5f47d240-14ea-11e6-88d7-6b53eed1db0e.PNG)
 
 5.「サーバの選択」画面が表示されるので対象サーバを選択し「次へ(N)」ボタンをクリックして下さい。
+![ws000003](https://cloud.githubusercontent.com/assets/12204265/15094851/f32c3612-14eb-11e6-85dc-3039e83d92c7.PNG)
 ![ws000005](https://cloud.githubusercontent.com/assets/12204265/15094783/85c34602-14ea-11e6-8090-4fab687ec0a0.PNG)
 
 6.「サーバの役割の選択」画面が表示されるので「Webサーバ(IIS)」にチェックを入れて下さい。
