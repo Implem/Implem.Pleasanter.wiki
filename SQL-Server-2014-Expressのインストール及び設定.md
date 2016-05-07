@@ -60,7 +60,7 @@
 1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014 Express」-「SQL Server 2014 Express 構成マネージャー」を起動して下さい。
   
 2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択する。そして、右ペインにて「TCP/IP」を右クリックし、「プロパティ(R)」をクリックして下さい。
-![image](https://cloud.githubusercontent.com/assets/17098267/15072542/6c608b1a-13ce-11e6-9497-e449234cb3d2.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/15091763/55023eae-148d-11e6-821e-dd920ff3b3e1.png)
   
 3.「プロトコル」タブの「有効」のプルダウンにて「はい」を選択し、「OK」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/15072549/766c42d4-13ce-11e6-9fef-5476461c1550.png)
