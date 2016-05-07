@@ -56,3 +56,4 @@
 3.左ペインにて「SQL Serverのサービス」を選択する。そして、右ペインにて「SQL Server(MSSQLSERVER)」を選択し、「再起動(T)」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/15072556/800af61e-13ce-11e6-9205-ebe2df222241.png)
 
+4.再起動が完了したら本手順は完了です。
