@@ -50,7 +50,7 @@
 ### TCP/IPの有効化<a name="section3.1">
 1.スタートボタンをクリックし、「すべてのアプリ」より、「Microsoft SQL Server 2014 Express」-「SQL Server 2014 Express 構成マネージャー」を起動して下さい。
   
-2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択する。そして、右ペインにて「TCP/IP」を右クリックし、「プロパティ(R)」をクリックして下さい。
+2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択する。そして、右ペインにて「TCP/IP」を右クリックし、「有効化(E)」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/15092646/e9684c4c-14aa-11e6-936e-2c071e25e50b.png)
     
 3.左ペインにて「SQL Serverのサービス」を選択する。そして、右ペインにて「SQL Server(MSSQLSERVER)」を選択し、「再起動(T)」をクリックして下さい。
