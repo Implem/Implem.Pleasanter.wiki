@@ -27,12 +27,12 @@
 
 10.「役割サービスの選択」画面が表示されるので「アプリケーション開発」配下の「ASP.NET 4.5」にチェックを入れて下さい。  
 ![ws000009](https://cloud.githubusercontent.com/assets/12204265/15094790/8613f638-14ea-11e6-8e17-8cbfcd16aa68.PNG)
-![ws000010](https://cloud.githubusercontent.com/assets/12204265/15094787/8610b0d6-14ea-11e6-88bb-4887876ede72.PNG)
 
 11.「ASP.NET 4.5に必要な機能を追加しますか？」画面が表示されるので「機能の追加」ボタンをクリックして下さい。  
-![ws000011](https://cloud.githubusercontent.com/assets/12204265/15094789/86116d64-14ea-11e6-82d9-281aaa0dd3e8.PNG)
+![ws000010](https://cloud.githubusercontent.com/assets/12204265/15094787/8610b0d6-14ea-11e6-88bb-4887876ede72.PNG)
 
 12.「ASP.NET 4.5」にチェックが入った事を確認し「次へ(N)」ボタンをクリックして下さい。  
+![ws000011](https://cloud.githubusercontent.com/assets/12204265/15094789/86116d64-14ea-11e6-82d9-281aaa0dd3e8.PNG)
 ![ws000012](https://cloud.githubusercontent.com/assets/12204265/15094788/8610afbe-14ea-11e6-9d2e-def393b331e4.PNG)
 
 13.「インストールオプションの確認」画面が表示されるので「インストール(I)」ボタンをクリックして下さい。  
