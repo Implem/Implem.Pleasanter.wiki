@@ -1,3 +1,11 @@
+## 本手順の前提条件
+* Microsoft Azure Web Appsが1インスタンス準備できている
+* Microsoft Azure SQL Databaseが1インスタンス準備できている
+* Microsoft Azure SQL Databaseの接続文字列が準備できている
+* Visual Studio 2015がインストールされたPCが準備できている
+* Visual Studio 2015にMicrosoft Azureを管理するためのアカウントの資格情報でログインしている
+
+## セットアップ手順
 1.下記のURLにアクセスし、「Download ZIP」ボタンをクリックして下さい。  
 https://github.com/Implem/Implem.Pleasanter  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097651/e369d1e6-155c-11e6-9f3d-ea010eecb550.png)
