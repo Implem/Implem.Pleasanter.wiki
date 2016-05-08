@@ -36,7 +36,7 @@
 6.「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933871/c8f31a1a-0ed7-11e6-8e7f-8a5cfb840367.png)
   
-7.「混交モード(M)(SQL Server認証とWindows認証)」にチェックを付け、任意のパスワードを設定して下さい。  
+7.「混合モード(M)(SQL Server認証とWindows認証)」にチェックを付け、任意のパスワードを設定して下さい。  
 (設定した任意のパスワードは、「プリザンターのインストール」にて使用するため控えて下さい。)  
 その後、「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933875/e3844c46-0ed7-11e6-9460-4b5dcb3f5866.png)
