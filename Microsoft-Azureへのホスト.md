@@ -54,4 +54,4 @@ https://github.com/Implem/Implem.Pleasanter
 * 「ログインID」: Administrator
 * 「パスワード」: pleasanter
 
-![image](https://cloud.githubusercontent.com/assets/12204265/15097719/c47b3da8-155f-11e6-80ed-fbb2b9a7603d.png)
+![image](https://cloud.githubusercontent.com/assets/17098267/14933982/2dab0ea0-0edc-11e6-8ae1-8f8470bbe796.png)
