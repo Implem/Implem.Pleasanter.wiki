@@ -22,4 +22,6 @@
 
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097658/42801942-155d-11e6-829a-2537704b5e5a.png)
 
-![default](https://cloud.githubusercontent.com/assets/12204265/15097677/11904b58-155e-11e6-887f-cc825cce7e1b.png)
+![image](https://cloud.githubusercontent.com/assets/12204265/15097677/11904b58-155e-11e6-887f-cc825cce7e1b.png)
+
+![image](https://cloud.githubusercontent.com/assets/12204265/15097689/8f06ce72-155e-11e6-90da-730b2506abac.png)
