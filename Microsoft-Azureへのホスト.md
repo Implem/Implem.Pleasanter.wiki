@@ -6,4 +6,6 @@
 
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097567/0b21d506-155a-11e6-839a-5502151821ba.png)
 
+![image](https://cloud.githubusercontent.com/assets/12204265/15097608/8c7eff7e-155b-11e6-8f37-879bfde11a9a.png)
+
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097601/41f33fec-155b-11e6-8906-9e7ec76943b4.png)
