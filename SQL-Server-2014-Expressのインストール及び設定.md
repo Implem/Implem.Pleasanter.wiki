@@ -1,4 +1,7 @@
-# SQL Server 2014 Expressのインストール及び設定
+## 注意事項
+SQL Server 2014 Expressはデータベース容量に10GBの制限があります。10GBを超えて使用する場合には製品版への移行またはMicrosoft Azureへの移行が必要です。
+
+## SQL Server 2014 Expressのインストール及び設定
 1. [SQL Server 2014 Expressのダウンロード](#section1)  
 2. [SQL Server 2014 Expressのインストール](#section2)  
 3. [SQL Server 2014 Expressの設定](#section3)  
