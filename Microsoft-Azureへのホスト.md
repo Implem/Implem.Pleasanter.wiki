@@ -1,13 +1,17 @@
-1.下記のURLにアクセスし、「Download ZIP」ボタンをクリックしてください。  
+1.下記のURLにアクセスし、「Download ZIP」ボタンをクリックして下さい。  
 https://github.com/Implem/Implem.Pleasanter  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097651/e369d1e6-155c-11e6-9f3d-ea010eecb550.png)
 
+2.ZIPファイルを任意のフォルダに解凍して下さい。その後、「Implem.Pleasanter-master」フォルダを開き「Implem.Pleasanter.sln」フィアルをダブルクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097646/abdc63a6-155c-11e6-8f2a-4d69e8c57d16.png)
 
+3.Visual Studio 2015が起動し「Microsoft Visual Studio」ダイアログが表示されるので「いいえ(N)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097295/e4756e16-1551-11e6-9207-c599c16ebda4.png)
 
+4.「ソース管理」ダイアログが表示されるので「OK」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097302/155a37fa-1552-11e6-8e1f-fec4fd162258.png)
 
+5.「セキュリティの警告」ダイアログが表示されるので「ソリューション内のすべてのプロジェクトに対して確認メッセージを表示する(A)」のチェックを外し、「OK」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097567/0b21d506-155a-11e6-839a-5502151821ba.png)
 
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097640/83570bc0-155c-11e6-9562-5a3e4feb9d9a.png)
