@@ -2,10 +2,10 @@
 https://github.com/Implem/Implem.Pleasanter  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097651/e369d1e6-155c-11e6-9f3d-ea010eecb550.png)
 
-2.ZIPファイルを任意のフォルダに解凍して下さい。その後、「Implem.Pleasanter-master」フォルダを開き「Implem.Pleasanter.sln」フィアルをダブルクリックして下さい。  
+2.ZIPファイルを任意のフォルダに解凍して下さい。その後、「Implem.Pleasanter-master」フォルダを開き「Implem.Pleasanter.sln」ファイルをダブルクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097646/abdc63a6-155c-11e6-8f2a-4d69e8c57d16.png)
 
-3.Visual Studio 2015が起動し「Microsoft Visual Studio」ダイアログが表示されるので「いいえ(N)」をクリックして下さい。  
+3.Visual Studioが起動し「Microsoft Visual Studio」ダイアログが表示されるので「いいえ(N)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097295/e4756e16-1551-11e6-9207-c599c16ebda4.png)
 
 4.「ソース管理」ダイアログが表示されるので「OK」をクリックして下さい。  
@@ -14,6 +14,7 @@ https://github.com/Implem/Implem.Pleasanter
 5.「セキュリティの警告」ダイアログが表示されるので「ソリューション内のすべてのプロジェクトに対して確認メッセージを表示する(A)」のチェックを外し、「OK」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097567/0b21d506-155a-11e6-839a-5502151821ba.png)
 
+6.Visual Studioが起動したら「ソリューションエクスプローラー」を開き「Implem.Pleasanter\App_Data\Parameters\Rds.json」を開きます。jsonファイルが開いたら下記のパラメータを設定し保存して下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097640/83570bc0-155c-11e6-9562-5a3e4feb9d9a.png)
 
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097626/3dc32dfa-155c-11e6-9461-b9abda848b57.png)
