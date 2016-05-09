@@ -2,8 +2,8 @@
 プリザンターのセットアップ手順及び、操作手順をキャプチャー画像や動画を使用して説明します。
 
 # セットアップ手順
-- [Windows 10へのセットアップ](../wiki/Windows-10へのセットアップ)
 - [Windows Server 2012 R2へのセットアップ](../wiki/Windows-Server-2012-R2へのセットアップ)
+- [Windows 10へのセットアップ](../wiki/Windows-10へのセットアップ)
 - [Microsoft Azureへのホスト](../wiki/Microsoft-Azureへのホスト)
 
 # 利用者向け操作手順
