@@ -29,9 +29,9 @@ SQL Server 2014 Expressはデータベースの最大容量が10GBに制限さ�
   
 4.以下の項目にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
 * 「インスタンス機能」-「データベース エンジンサービス」
-* 「共有機能」-「管理ツール-基本」-「管理ツール-完全」
+* 「共有機能」-「管理ツール-基本」
   
-![image](https://cloud.githubusercontent.com/assets/17098267/14933866/b2a42a10-0ed7-11e6-8570-24769e413998.png)
+![image](https://cloud.githubusercontent.com/assets/12204265/15141884/499ab4d6-16dd-11e6-8aef-e2f7b1607e16.png)
   
 5.「既定のインスタンス(D)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933868/bee8b3ae-0ed7-11e6-80d0-1a290dcd2535.png)
