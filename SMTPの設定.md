@@ -15,7 +15,7 @@
 |SendGridSmtpUser|null|SMTPサーバを使用する場合には使用不可。|
 |SendGridSmtpPassword|null|SMTPサーバを使用する場合には使用不可。|
 |LdapDeptCode|例）departmentNumber|組織コードに使用する属性の名称。|
-|SupportFrom|例）\"Pleasanter.org\" <support@pleasanter.org>|サポート用メールアドレスを指定。|
+|SupportFrom|例）support@example.com|サポート用メールアドレスを指定。|
 |InternalDomains|例）.example.com|メールの送信先ドメインを制限する場合には、ホワイトリストをカンマ区切りで指定。|
 
 3.Windows環境の場合はIISを再起動して下さい。Microsoft Azure環境の場合は編集したソースコードをデプロイして下さい。
