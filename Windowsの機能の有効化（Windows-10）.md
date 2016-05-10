@@ -7,12 +7,12 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933771/ac41fc9a-0ed4-11e6-872a-e023bf7e1c66.png)
   
 4.以下の項目にチェックを付け、「OK」ボタンをクリックして下さい。  
+* .NET Framework 3.5
 * インターネットインフォメーションサービス
-* .NET 拡張機能 3.5
 * ASP.NET 4.6
   
-![image](https://cloud.githubusercontent.com/assets/17098267/14933777/ce46b93e-0ed4-11e6-92bb-63149020748a.png)
-![image](https://cloud.githubusercontent.com/assets/17098267/14933780/d8427cd4-0ed4-11e6-9480-51086ed656cd.png)
+![image](https://cloud.githubusercontent.com/assets/12204265/15141882/493d6d80-16dd-11e6-9f5e-f0d4d067c0ef.png)
+![image](https://cloud.githubusercontent.com/assets/12204265/15141883/49715d16-16dd-11e6-9883-00cc66870717.png)
   
 5.「Windows Update からファイルをダウンロードする」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933788/f5e7a020-0ed4-11e6-99cd-39ebf3272e04.png)
