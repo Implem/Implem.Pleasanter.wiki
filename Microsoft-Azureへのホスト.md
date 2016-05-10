@@ -33,34 +33,37 @@ https://github.com/Implem/Implem.Pleasanter
 |UserConnectionString|********|Microsoft Azure SQL Databaseの接続文字列。|
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097640/83570bc0-155c-11e6-9562-5a3e4feb9d9a.png)
 
-7.「ソリューションエクスプローラー」を開き「Implem.CodeDefiner」を右クリックし、「スタートアッププロジェクトに設定(A)」をクリックして下さい。  
+7.その他の設定を行う場合には下記の手順を実施して下さい。
+- [LDAP認証の設定](../wiki/LDAP認証の設定)
+
+8.「ソリューションエクスプローラー」を開き「Implem.CodeDefiner」を右クリックし、「スタートアッププロジェクトに設定(A)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097626/3dc32dfa-155c-11e6-9461-b9abda848b57.png)
 
-8.「ソリューションエクスプローラー」を開き「Implem.CodeDefiner」を右クリックし、「プロパティ」をクリックして下さい。  
+9.「ソリューションエクスプローラー」を開き「Implem.CodeDefiner」を右クリックし、「プロパティ」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097629/4903440c-155c-11e6-94f8-3f0b28cc43d0.png)
 
-9.「デバッグ」をクリックしてください。「コマンドライン引数(N)」に「_rds」と入力して下さい。その後、キーボードから「CTRL+F5」と操作し「CodeDefiner」を起動して下さい。  
+10.「デバッグ」をクリックしてください。「コマンドライン引数(N)」に「_rds」と入力して下さい。その後、キーボードから「CTRL+F5」と操作し「CodeDefiner」を起動して下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097612/bf855602-155b-11e6-8529-4b207caaa2ba.png)
 
-10.「CodeDefiner」がSQL Databaseにテーブルを作成します。処理が完了するまで待ちます。  
+11.「CodeDefiner」がSQL Databaseにテーブルを作成します。処理が完了するまで待ちます。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097601/41f33fec-155b-11e6-8906-9e7ec76943b4.png)
 
-11.「ソリューションエクスプローラー」を開き「Implem.Pleasanter」を右クリックし、「公開(B)」をクリックして下さい。  
+12.「ソリューションエクスプローラー」を開き「Implem.Pleasanter」を右クリックし、「公開(B)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097656/3a2c3d98-155d-11e6-9dcb-82ff090b17ef.png)
 
-12.「Webを発行」ダイアログが表示されるので「Microsoft Azure Web Apps(W)」をクリックして下さい。  
+13.「Webを発行」ダイアログが表示されるので「Microsoft Azure Web Apps(W)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097658/42801942-155d-11e6-829a-2537704b5e5a.png)
 
-13.「Microsoft Azure」のアカウント及び「Web Apps」のインスタンスを選択して下さい。  
+14.「Microsoft Azure」のアカウント及び「Web Apps」のインスタンスを選択して下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097677/11904b58-155e-11e6-887f-cc825cce7e1b.png)
 
-14.「接続」画面にパラメータが自動入力されるので、「次へ(X)」をクリックして下さい。  
+15.「接続」画面にパラメータが自動入力されるので、「次へ(X)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097689/8f06ce72-155e-11e6-90da-730b2506abac.png)
 
-15.「設定」画面で「File Publish Options」を開き「Remove additional files at destination」にチェックを入れ、「発行(P)」をクリックしてください。  
+16.「設定」画面で「File Publish Options」を開き「Remove additional files at destination」にチェックを入れ、「発行(P)」をクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097695/e373af98-155e-11e6-9991-1326e064e679.png)
 
-16.Pleasanterの画面が表示されるので、以下の資格情報でログインして下さい。
+17.Pleasanterの画面が表示されるので、以下の資格情報でログインして下さい。
 * 「ログインID」: Administrator
 * 「パスワード」: pleasanter
 
