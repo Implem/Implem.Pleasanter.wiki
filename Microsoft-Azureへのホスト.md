@@ -35,6 +35,7 @@ https://github.com/Implem/Implem.Pleasanter
 
 7.その他の設定を行う場合には下記の手順を実施して下さい。
 - [LDAP認証の設定](../wiki/LDAP認証の設定)
+- [メールの設定](../wiki/メールの設定)
 
 8.「ソリューションエクスプローラー」を開き「Implem.CodeDefiner」を右クリックし、「スタートアッププロジェクトに設定(A)」をクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097626/3dc32dfa-155c-11e6-9461-b9abda848b57.png)
