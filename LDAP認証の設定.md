@@ -14,9 +14,9 @@
 |LdapSearchRoot|例）LDAP://dc.example.local/dc=example,dc=local|LDAPの検索開始位置を指定。|
 |LdapSearchProperty|例）sAMAccountName|ログイン名に使用する属性の名称。|
 |LdapTenantId|1|変更不可。|
-|LdapDeptCode|例）departmentNumber|組織コードに使用する属性の名称。|
-|LdapDeptName||組織コードに使用する属性の名称。|
-|LdapUserCode||ユーザコードに使用する属性の名称。|
+|LdapDeptCode||組織コードに使用する属性の名称。|
+|LdapDeptName|例）department|組織名に使用する属性の名称。|
+|LdapUserCode|例）employeeNumber|ユーザコードに使用する属性の名称。|
 |LdapFirstName|例）givenName|ファーストネームに使用する属性の名称。|
 |LdapLastName|例）sn|ラストネームに使用する属性の名称。|
 |LdapMailAddress|例）mail|ユーザのメールアドレスに使用する属性の名称。|
