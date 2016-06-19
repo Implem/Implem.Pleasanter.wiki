@@ -39,7 +39,7 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175327/48938098-3624-11e6-89cb-8fc4a009a806.png)
   
 5.以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックして下さい。
-* 「インスタンス機能」-「データベース エンジンサービス」
+* 「インスタンス機能」-「データベース エンジン サービス」
   
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175328/6d5eee58-3624-11e6-80bf-310a18c82a22.png)
   
