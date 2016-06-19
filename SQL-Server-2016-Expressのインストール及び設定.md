@@ -64,7 +64,6 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 12.コンピュータを再起動して下さい。
 
 ## SQL Server 2016 Expressの設定<a name="section3">
-* [TCP/IPの有効化](#section3.1)
 
 ### TCP/IPの有効化<a name="section3.1">
 1.スタートボタンをクリックして下さい。その後、Windows 10は「すべてのアプリ」、Windows Server 2012 R2は画面左下の「下矢印」をクリックし「Microsoft SQL Server 2016 Express」-「SQL Server 2016 Express 構成マネージャー」を起動して下さい。
