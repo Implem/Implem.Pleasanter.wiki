@@ -29,7 +29,7 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175320/b23d3abc-3623-11e6-9993-005cacb34d96.png)
   
-2.「ライセンス条項に同意します。(A)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。  
+2.「ライセンス条項に同意します。(A)」にチェックし「次へ(N)>」ボタンをクリックして下さい。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175325/dabb3854-3623-11e6-9627-1aaae19427de.png)
   
 3.「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックして下さい。
@@ -43,13 +43,13 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
   
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175328/6d5eee58-3624-11e6-80bf-310a18c82a22.png)
   
-6.「既定のインスタンス(D)」にチェックを付け、「次へ(N)>」ボタンをクリックして下さい。
+6.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175331/bd95a9fc-3624-11e6-888d-64b8bbbffd06.png)
   
 7.「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175340/e21581bc-3624-11e6-93d4-4942484a6118.png)
   
-8.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックを付け、任意のパスワードを設定して下さい。  
+8.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定して下さい。  
 (設定したパスワードは、「プリザンターのインストール」にて使用するため控えて下さい。)  
 その後、「次へ(N)>」ボタンをクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175346/0e246d22-3625-11e6-9cc6-e135fdee5469.png)
