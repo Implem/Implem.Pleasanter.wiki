@@ -1,3 +1,6 @@
+## 概要
+本手順では、**[簡易な業務のWeb化に使えるOSS「プリザンター」](https://github.com/Implem/Implem.Pleasanter)**のデータベースとして、ローカル環境にSQL Serverをインストールします。
+
 ## 注意事項
 SQL Server 2016 Expressはデータベースの最大容量が10GBに制限されています。10GBを超えて使用する場合には上位Editionへの移行またはMicrosoft Azureへの移行が必要です。
 
@@ -66,8 +69,8 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 ## SQL Server 2016 Expressの設定<a name="section3">
 
 ### TCP/IPの有効化<a name="section3.1">
-1.スタートボタンをクリックして下さい。その後、Windows 10は「すべてのアプリ」、Windows Server 2012 R2は画面左下の「下矢印」をクリックし「Microsoft SQL Server 2016 Express」-「SQL Server 2016 Express 構成マネージャー」を起動して下さい。
-  
+1.Windows Server 2012 R2はスタートボタンをクリック、「Microsoft SQL Server 2016 Express」-「SQL Server 2016 Express 構成マネージャー」を起動して下さい。Windows10はWindowsキー+Rと操作し、ファイル名を指定して実行ダイアログを表示し「SQLServerManager13.msc」を実行してください。
+
 2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択して下さい。その後、右ペインにて「TCP/IP」を右クリックし「有効化(E)」をクリックして下さい。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175393/71bd102c-3626-11e6-94d0-9df1953ffaca.png)
     
