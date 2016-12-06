@@ -11,7 +11,7 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 
 ## SQL Server 2016 Expressのダウンロード<a name="section1">
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックして下さい。　　
-<https://www.microsoft.com/ja-JP/download/details.aspx?id=52679>
+<https://www.microsoft.com/ja-JP/download/details.aspx?id=54284>
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175292/3f04f720-3622-11e6-9b0a-07d362979a75.png)
   
 2.「実行(R)」ボタンをクリックして下さい。
