@@ -3,7 +3,7 @@ Windows 10へセットアップするには下記の手順を実施します。
 
 ## 前提となるソフトウェアのインストール及び設定
 プリザンターをインストールするためには、下記のソフトウェアのインストール及び設定が必要になります。
-- [Windowsの機能の有効化（Windows 10）](../wiki/Windowsの機能の有効化（Windows 10）)
+- [Windowsの機能の有効化（Windows 10）](../wiki/Windowsの機能の有効化（Windows-10）)
 - [SQL Server 2016 Expressのインストールおよび設定](../wiki/SQL Server 2016 Expressのインストール及び設定)
 - [Web Deploy v3.5のインストール](../wiki/Web Deploy v3.5のインストール)
 
