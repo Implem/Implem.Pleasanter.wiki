@@ -1,11 +1,11 @@
-1.Authentication.jsonを開いて下さい。  
+1.Authentication.jsonを開いてください。  
 
 |環境|格納場所|
 |:--|:--|
 |Windows|%SystemRoot%\inetpub\wwwroot\pleasanter\App_Data\Parameters|
 |Microsoft Azure|.\Implem.Pleasanter\App_Data\Parameters|
 
-2.下記の通りjsonファイルを編集し保存して下さい。
+2.下記の通りjsonファイルを編集し保存してください。
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
@@ -21,4 +21,4 @@
 |LdapLastName|例）sn|ラストネームに使用する属性の名称。|
 |LdapMailAddress|例）mail|ユーザのメールアドレスに使用する属性の名称。|
 
-3.Windows環境の場合はIISを再起動して下さい。Microsoft Azure環境の場合は編集したソースコードをデプロイして下さい。
+3.Windows環境の場合はIISを再起動してください。Microsoft Azure環境の場合は編集したソースコードをデプロイしてください。
