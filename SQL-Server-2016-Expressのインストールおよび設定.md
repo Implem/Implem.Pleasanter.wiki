@@ -1,10 +1,10 @@
 ## 概要
-本手順では、**[簡易な業務のWeb化に使えるOSS「プリザンター」](https://github.com/Implem/Implem.Pleasanter)**のデータベースとして、ローカル環境にSQL Serverをインストールします。
+本手順では、 **[簡易な業務のWeb化に使えるOSS「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** のデータベースとして、ローカル環境にSQL Serverをインストールします。
 
 ## 注意事項
 SQL Server 2016 Expressはデータベースの最大容量が10GBに制限されています。10GBを超えて使用する場合には上位Editionへの移行またはMicrosoft Azureへの移行が必要です。
 
-## SQL Server 2016 Expressのインストール及び設定
+## SQL Server 2016 Expressのインストールおよび設定
 1. [SQL Server 2016 Expressのダウンロード](#section1)  
 2. [SQL Server 2016 Expressのインストール](#section2)  
 3. [SQL Server 2016 Expressの設定](#section3)  
