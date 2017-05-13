@@ -1,5 +1,5 @@
 ## 概要
-本手順では、**[簡易な業務のWeb化に使えるOSS「プリザンター」](https://github.com/Implem/Implem.Pleasanter)**の動作に必要となるIISおよびASP.NETの有効化を行います。
+本手順では、 **[簡易な業務のWeb化に使えるOSS「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** の動作に必要となるIISおよびASP.NETの有効化を行います。
 
 ## Windowsの機能の有効化
 1.「サーバマネージャー」を起動してください。
