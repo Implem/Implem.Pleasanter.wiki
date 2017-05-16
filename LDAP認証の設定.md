@@ -11,7 +11,7 @@
 |:--|:--|:--|
 |Provider|LDAP|LDAPによる外部認証を使用。|
 |PasswordExpirationPeriod|0|LDAP認証の場合、本パラメータは無効のため0を指定。|
-|LdapSearchRoot|例）LDAP://dc.example.local/dc=example,dc=local|LDAPの検索開始位置を指定。|
+|LdapSearchRoot|例）LDAP://dc.example.local/dc=example,dc=local|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。|
 |LdapSearchProperty|例）sAMAccountName|ログイン名に使用する属性の名称。|
 |LdapTenantId|1|変更不可。|
 |LdapDeptCode||組織コードに使用する属性の名称。|
