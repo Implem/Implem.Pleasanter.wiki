@@ -29,7 +29,7 @@
 |4|[Wiki](https://github.com/Implem/Implem.Pleasanter/wiki#wiki%E6%A9%9F%E8%83%BD)|メモやリンク集などに利用できるWiki|
 
 ## フォルダ機能
-テーブルやWikiをまとめて格納できる情報の入れ物です。
+[テーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)や[Wiki](https://github.com/Implem/Implem.Pleasanter/wiki#wiki%E6%A9%9F%E8%83%BD)をまとめて格納できる情報の入れ物です。
 
 |No|機能名|説明|
 |:--:|:---|:---|
