@@ -21,12 +21,14 @@
 
 ![bitmap3](https://user-images.githubusercontent.com/17098267/27813588-cebe4ff0-60b1-11e7-92be-d4008e5ade36.png)
 
+## 主な機能
+プリザンターには以下の4種類の機能があります。
 |No|機能名|説明|
 |:--:|:---|:---|
-|1|[フォルダ](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E6%A9%9F%E8%83%BD)|ファイルサーバのような階層構造|
-|2|[期限付きテーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)|タスク管理など期限の管理を行うための一覧表|
-|3|[記録テーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)|資産管理やノウハウ集など情報の記録や管理に役立つ一覧表|
-|4|[Wiki](https://github.com/Implem/Implem.Pleasanter/wiki#wiki%E6%A9%9F%E8%83%BD)|メモやリンク集などに利用できるWiki|
+|1|[フォルダ](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E6%A9%9F%E8%83%BD)|ファイルサーバのようなツリー形式のデータ構造を作るための機能|
+|2|[期限付きテーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)|タスク管理など期限の管理を行うための一覧表を作るための機能|
+|3|[記録テーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)|資産管理やノウハウ集など情報の記録や管理に役立つ一覧表を作るための機能|
+|4|[Wiki](https://github.com/Implem/Implem.Pleasanter/wiki#wiki%E6%A9%9F%E8%83%BD)|メモやリンク集などに利用できるWikiを作るための機能|
 
 ## フォルダ機能
 [テーブル](https://github.com/Implem/Implem.Pleasanter/wiki#%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E6%A9%9F%E8%83%BD)や[Wiki](https://github.com/Implem/Implem.Pleasanter/wiki#wiki%E6%A9%9F%E8%83%BD)をまとめて格納できる情報の入れ物です。
