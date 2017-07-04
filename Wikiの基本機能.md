@@ -5,14 +5,14 @@
 1. フォルダのタイトルを入力し、「作成」ボタンをクリックしてください。
 1. 画面下に「""の作成が完了しました。」とメッセージが表示されたら完了です。
 
-![wiki](https://user-images.githubusercontent.com/17098267/27827247-580d42fe-60f1-11e7-80b0-2ccd03b1aeae.gif)
+![wiki](https://user-images.githubusercontent.com/17098267/27827249-580e0a54-60f1-11e7-8b8e-fb519954f386.gif)
 
 ## Wikiの更新
 
 1. Wikiの編集後に「更新」ボタンをクリックしてください。
 1. 画面下に「""を更新しました。」とメッセージが表示されたら完了です。
 
-![wiki](https://user-images.githubusercontent.com/17098267/27827249-580e0a54-60f1-11e7-8b8e-fb519954f386.gif)
+![wiki](https://user-images.githubusercontent.com/17098267/27827248-580dbac2-60f1-11e7-806c-a9a6ed54c1c6.gif)
 
 ## Wikiの削除
 
@@ -21,4 +21,4 @@
 1. 削除の可否について確認するポップアップが表示されます。「OK」をクリックしてください。
 1. 画面下に「"" の削除が完了しました。」とメッセージが表示されたら完了です。
 
-![wiki](https://user-images.githubusercontent.com/17098267/27827248-580dbac2-60f1-11e7-806c-a9a6ed54c1c6.gif)
+![wiki](https://user-images.githubusercontent.com/17098267/27827247-580d42fe-60f1-11e7-80b0-2ccd03b1aeae.gif)
