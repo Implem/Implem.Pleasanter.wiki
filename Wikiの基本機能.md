@@ -1,3 +1,9 @@
+Wikiの基本機能は以下のとおりです。
+
+* [Wikiの新規作成](https://github.com/Implem/Implem.Pleasanter/wiki/Wiki%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A9%9F%E8%83%BD#wiki%E3%81%AE%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90)
+* [Wikiの更新](https://github.com/Implem/Implem.Pleasanter/wiki/Wiki%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A9%9F%E8%83%BD#wiki%E3%81%AE%E6%9B%B4%E6%96%B0)
+* [Wikiの削除](https://github.com/Implem/Implem.Pleasanter/wiki/Wiki%E3%81%AE%E5%9F%BA%E6%9C%AC%E6%A9%9F%E8%83%BD#wiki%E3%81%AE%E5%89%8A%E9%99%A4)
+
 ## Wikiの新規作成
 
 1. 画面右上の「新規作成」をクリックしてください。
