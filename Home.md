@@ -3,6 +3,7 @@
 
 # セットアップ手順
 - [Windows Server 2012 R2へのセットアップ](../wiki/Windows-Server-2012-R2へのセットアップ)
+- [Windows 7へのセットアップ](../wiki/Windows-7へのセットアップ)
 - [Windows 10へのセットアップ](../wiki/Windows-10へのセットアップ)
 - [Microsoft Azureへのホスト](../wiki/Microsoft-Azureへのホスト)
 
