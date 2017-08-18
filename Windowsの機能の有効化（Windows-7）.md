@@ -3,7 +3,8 @@
 
 ## Windowsの機能の有効化
 1.スタートボタンをクリックし、「コントロールパネル(P)」をクリックしてください。  
-  
+![image](https://user-images.githubusercontent.com/17098267/29481362-5ded40b4-84bb-11e7-9319-e2ccaf6963b8.png)
+
 2.「プログラム」をクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933774/c1b1027e-0ed4-11e6-853e-4627274542ad.png)
   
