@@ -6,21 +6,20 @@
 ![image](https://user-images.githubusercontent.com/17098267/29481362-5ded40b4-84bb-11e7-9319-e2ccaf6963b8.png)
 
 2.「プログラム」をクリックしてください。  
-![image](https://cloud.githubusercontent.com/assets/17098267/14933774/c1b1027e-0ed4-11e6-853e-4627274542ad.png)
+![image](https://user-images.githubusercontent.com/17098267/29481384-b948ad9a-84bb-11e7-8ef7-41496723bede.png)
   
 3.「Windowsの機能の有効化または無効化」をクリックしてください。  
-![image](https://cloud.githubusercontent.com/assets/17098267/14933771/ac41fc9a-0ed4-11e6-872a-e023bf7e1c66.png)
+![image](https://user-images.githubusercontent.com/17098267/29481405-fafb89ce-84bb-11e7-8a9c-6c95a77911f9.png)
   
 4.以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-* .NET Framework 3.5
+* Microsoft .NET Framework 3.5.1
 * インターネットインフォメーションサービス
-* ASP.NET 4.6
+* ASP.NET
   
-![image](https://cloud.githubusercontent.com/assets/12204265/15141882/493d6d80-16dd-11e6-9f5e-f0d4d067c0ef.png)
-![image](https://cloud.githubusercontent.com/assets/12204265/15141883/49715d16-16dd-11e6-9883-00cc66870717.png)
+![image](https://user-images.githubusercontent.com/17098267/29481416-1aec8576-84bc-11e7-8f43-bd12763609f2.png)
+![image](https://user-images.githubusercontent.com/17098267/29481417-1b041420-84bc-11e7-8e3e-fc70bb58b51f.png)
   
-5.「Windows Update からファイルをダウンロードする」をクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/17098267/14933788/f5e7a020-0ed4-11e6-99cd-39ebf3272e04.png)
-  
-6.「閉じる」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/17098267/14933793/17ca5296-0ed5-11e6-9843-f11e18f72242.png)
+5.インストールが完了するまで待ちます。
+![image](https://user-images.githubusercontent.com/17098267/29481474-8cb21c70-84bc-11e7-8a09-11a2b39c9336.png)
+
+6.インストールが完了したら本手順は完了です。
