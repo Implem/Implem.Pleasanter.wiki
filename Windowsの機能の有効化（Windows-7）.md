@@ -1,7 +1,12 @@
 ## 概要
 本手順では、 **[脱エクセルを実現する情報共有ツール「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** の動作に必要となるIISおよびASP.NETの有効化を行います。
 
-## Windowsの機能の有効化
+## Windowsの機能の有効化（Windows 7）
+1. [Windowsの機能の有効化](#section1)  
+2. [.NET Framework 4.6のインストール](#section2)  
+3. [ASP.NET 4.0のインストール](#section3)  
+
+## Windowsの機能の有効化<a name="section1">
 1.スタートボタンをクリックし、「コントロールパネル(P)」をクリックしてください。  
 ![image](https://user-images.githubusercontent.com/17098267/29481362-5ded40b4-84bb-11e7-9319-e2ccaf6963b8.png)
 
@@ -24,7 +29,7 @@
 
 6.インストールが完了したら本手順は完了です。
 
-## .NET Framework 4.6のインストール
+## .NET Framework 4.6のインストール<a name="section2">
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=48130>
 ![image](https://user-images.githubusercontent.com/17098267/29482313-196ff706-84ca-11e7-849d-ee7851f83be9.png)
@@ -40,7 +45,7 @@
 5.「完了(F)」ボタンをクリックしてください。本手順は完了です。
 ![image](https://user-images.githubusercontent.com/17098267/29482312-196c009c-84ca-11e7-89f9-547489de675f.png)
 
-## ASP.NET 4.0のインストール
+## ASP.NET 4.0のインストール<a name="section3">
 1.コマンドプロンプトを管理者として実行します。スタートメニューを開き、「すべてのプログラム」をクリックしてください。「アクセサリ」-「コマンドプロンプト」を開いてください。「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29482091-99a1f456-84c5-11e7-9e19-054d4ed79d1a.png)
 
