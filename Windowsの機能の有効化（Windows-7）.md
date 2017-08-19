@@ -24,11 +24,12 @@
 
 6.インストールが完了したら本手順は完了です。
 
-## .NET Frameworkを4.0に変更
+## ASP.NET 4.0のインストール
 1.コマンドプロンプトを管理者として実行します。スタートメニューを開き、「すべてのプログラム」をクリックしてください。「アクセサリ」-「コマンドプロンプト」を開いてください。「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
-![image]()
+![image](https://user-images.githubusercontent.com/17098267/29482092-99b8c438-84c5-11e7-8731-ed9cc8369710.png)
 
 2.以下を入力して実行します。  
-「C:\Windows\Microsoft.NET\Framework64\v4.0.30319\aspnet_regiis -i」
-
-3.「ASP.NET（4.0.30319）のインストールが完了しました」と表示されたら本手順は完了です。
+「C:\Windows\Microsoft.NET\Framework64\v4.0.30319\aspnet_regiis -i」  
+  
+「ASP.NET（4.0.30319）のインストールが完了しました」と表示されたら本手順は完了です。
+![image](https://user-images.githubusercontent.com/17098267/29482091-99a1f456-84c5-11e7-9e19-054d4ed79d1a.png)
