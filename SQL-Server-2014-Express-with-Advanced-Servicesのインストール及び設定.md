@@ -27,7 +27,7 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 ![image](https://user-images.githubusercontent.com/17098267/29481777-4bf2c4ce-84c0-11e7-9a85-ba7a8c2316e7.png)
   
 3.「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29481778-55c4952c-84c0-11e7-84ec-f2f46208f296.png)
+![image](https://user-images.githubusercontent.com/17098267/29483234-f2b492ee-84dc-11e7-8a03-b775d1a557ac.png)
 
 4.以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。
 * 「インスタンス機能」-「データベース エンジン サービス」
@@ -42,13 +42,13 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 ![image](https://user-images.githubusercontent.com/17098267/29481790-88589984-84c0-11e7-9e8d-17ff195db10c.png)
   
 7.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29481797-954b96d2-84c0-11e7-9ee4-f0431a06319d.png)
+![image](https://user-images.githubusercontent.com/17098267/29483237-f2ef497a-84dc-11e7-8998-eba9f03d672d.png)
 
 8.インストールが完了するまで待ちます。
-![image](https://user-images.githubusercontent.com/17098267/29481800-a0791c0a-84c0-11e7-97e0-1ec36ee574b7.png)
+![image](https://user-images.githubusercontent.com/17098267/29483235-f2e14370-84dc-11e7-9a06-c3a8d674a494.png)
 
 9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29481803-b3ae3ce2-84c0-11e7-8036-c9e32df77bae.png)
+![image](https://user-images.githubusercontent.com/17098267/29483236-f2e6cb2e-84dc-11e7-935d-0b2c62998f5e.png)
 
 10.コンピュータを再起動してください。
 
