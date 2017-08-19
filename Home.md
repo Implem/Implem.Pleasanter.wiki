@@ -1,10 +1,10 @@
 # プリザンター利用ガイド
-プリザンターのセットアップ手順および、機能について説明します。
+プリザンターのインストール手順および、機能について説明します。
 
-# セットアップ手順
-- [Windows Server 2012 R2へのセットアップ](../wiki/Windows-Server-2012-R2へのセットアップ)
-- [Windows 7へのセットアップ](../wiki/Windows-7へのセットアップ)
-- [Windows 10へのセットアップ](../wiki/Windows-10へのセットアップ)
+# インストール手順
+- [Windows Server 2012 R2へのインストール](../wiki/Windows-Server-2012-R2へのインストール)
+- [Windows 7へのインストール](../wiki/Windows-7へのインストール)
+- [Windows 10へのインストール](../wiki/Windows-10へのインストール)
 - [Microsoft Azureへのホスト](../wiki/Microsoft-Azureへのホスト)
 
 # プリザンターとは
