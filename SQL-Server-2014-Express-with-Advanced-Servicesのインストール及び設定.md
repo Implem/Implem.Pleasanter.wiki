@@ -12,12 +12,14 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 ## SQL Server 2014 Express with Advanced Servicesのダウンロード<a name="section1">
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=42299&lc=1041>
-![image](https://user-images.githubusercontent.com/17098267/29481627-76825f44-84be-11e7-9f6e-73db8fc43a83.png)
-  
-2.「ExpressAdv 64BIT\SQLEXPRADV_x64_JPN.exe」にチェックを付け、「次へ」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481628-76877ef2-84be-11e7-8034-c48684b9ca1b.png)
   
-3.ダウンロードしたファイルをクリックし、任意の場所に展開してください。
+2.「ExpressAdv 64BIT\SQLEXPRADV_x64_JPN.exe」にチェックを付け、「次へ」ボタンをクリックしてください。
+![image](https://user-images.githubusercontent.com/17098267/29481627-76825f44-84be-11e7-9f6e-73db8fc43a83.png)
+  
+3.ダウンロードが完了するまで待ちます。 
+
+4.ダウンロードしたファイルを実行し、任意の場所に展開してください。
 
 ## SQL Server 2014 Express with Advanced Servicesのインストール<a name="section2">
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
