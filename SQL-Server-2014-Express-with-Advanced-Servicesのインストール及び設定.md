@@ -23,39 +23,36 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 
 ## SQL Server 2014 Express with Advanced Servicesのインストール<a name="section2">
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175320/b23d3abc-3623-11e6-9993-005cacb34d96.png)
+![image]()
   
 2.「ライセンス条項に同意します。(A)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
-![image](https://cloud.githubusercontent.com/assets/12204265/16175325/dabb3854-3623-11e6-9627-1aaae19427de.png)
+![image]()
   
 3.「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175326/fd3ff8b0-3623-11e6-8d5d-a6f3236b7681.png)
+![image]()
 
 4.「次へ(N)」をクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175327/48938098-3624-11e6-89cb-8fc4a009a806.png)
+![image]()
   
 5.以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。
 * 「インスタンス機能」-「データベース エンジン サービス」
-  
-![image](https://cloud.githubusercontent.com/assets/12204265/16175328/6d5eee58-3624-11e6-80bf-310a18c82a22.png)
+* 「インスタンス機能」-「データベース エンジン サービス」-「検索のためのフルテキスト抽出とセマンティック抽出」
+![image]()  
   
 6.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175331/bd95a9fc-3624-11e6-888d-64b8bbbffd06.png)
+![image]()
   
 7.「次へ(N)>」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175340/e21581bc-3624-11e6-93d4-4942484a6118.png)
+![image]()
   
 8.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175346/0e246d22-3625-11e6-9cc6-e135fdee5469.png)
+![image]()
 
 9.インストールが完了するまで待ちます。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175369/8c9b4f18-3625-11e6-8f21-2fd70ee798b6.png)
+![image]()
 
-10.下記のダイアログが表示された場合には「OK」をクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175378/efce927a-3625-11e6-9564-c27e8c7258a0.png)
-  
-11.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
-![image](https://cloud.githubusercontent.com/assets/12204265/16175382/18ae702a-3626-11e6-915e-fc1f24a3988c.png)
+10.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
+![image]()
 
 12.コンピュータを再起動してください。
 
