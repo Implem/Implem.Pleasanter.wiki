@@ -29,30 +29,27 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 3.「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481778-55c4952c-84c0-11e7-84ec-f2f46208f296.png)
 
-4.「次へ(N)」をクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29481780-61d1cb96-84c0-11e7-95ef-f1817b2475c2.png)
-  
-5.以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。
+4.以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。
 * 「インスタンス機能」-「データベース エンジン サービス」
 * 「インスタンス機能」-「データベース エンジン サービス」-「検索のためのフルテキスト抽出とセマンティック抽出」
 ![image](https://user-images.githubusercontent.com/17098267/29481781-6fb8e3fc-84c0-11e7-8470-5f1bf4c6cf0e.png)  
   
-6.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。
+5.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481787-7e325af8-84c0-11e7-9261-d3636a2ee834.png)
   
-7.「次へ(N)>」ボタンをクリックしてください。
+6.「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481790-88589984-84c0-11e7-9e8d-17ff195db10c.png)
   
-8.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
+7.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481797-954b96d2-84c0-11e7-9ee4-f0431a06319d.png)
 
-9.インストールが完了するまで待ちます。
+8.インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/17098267/29481800-a0791c0a-84c0-11e7-97e0-1ec36ee574b7.png)
 
-10.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
+9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481803-b3ae3ce2-84c0-11e7-8036-c9e32df77bae.png)
 
-12.コンピュータを再起動してください。
+10.コンピュータを再起動してください。
 
 ## SQL Server 2014 Express with Advanced Servicesの設定<a name="section3">
 
