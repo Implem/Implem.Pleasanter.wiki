@@ -9,15 +9,16 @@
 ![image](https://user-images.githubusercontent.com/17098267/29481384-b948ad9a-84bb-11e7-8ef7-41496723bede.png)
   
 3.「Windowsの機能の有効化または無効化」をクリックしてください。  
-![image](https://user-images.githubusercontent.com/17098267/29481405-fafb89ce-84bb-11e7-8a9c-6c95a77911f9.png)
+![image](https://user-images.githubusercontent.com/17098267/29482119-0649ae14-84c6-11e7-890c-f7e79edb611c.png)
   
 4.以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
 * Microsoft .NET Framework 3.5.1
 * インターネットインフォメーションサービス
 * ASP.NET
-  
+
+![image](https://user-images.githubusercontent.com/17098267/29481417-1b041420-84bc-11e7-8e3e-fc70bb58b51f.png)  
 ![image](https://user-images.githubusercontent.com/17098267/29481416-1aec8576-84bc-11e7-8f43-bd12763609f2.png)
-![image](https://user-images.githubusercontent.com/17098267/29481417-1b041420-84bc-11e7-8e3e-fc70bb58b51f.png)
+
   
 5.インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/17098267/29481474-8cb21c70-84bc-11e7-8a09-11a2b39c9336.png)
@@ -26,10 +27,10 @@
 
 ## ASP.NET 4.0のインストール
 1.コマンドプロンプトを管理者として実行します。スタートメニューを開き、「すべてのプログラム」をクリックしてください。「アクセサリ」-「コマンドプロンプト」を開いてください。「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29482092-99b8c438-84c5-11e7-8731-ed9cc8369710.png)
+![image](https://user-images.githubusercontent.com/17098267/29482091-99a1f456-84c5-11e7-9e19-054d4ed79d1a.png)
 
 2.以下を入力して実行します。  
 「C:\Windows\Microsoft.NET\Framework64\v4.0.30319\aspnet_regiis -i」  
   
 「ASP.NET（4.0.30319）のインストールが完了しました」と表示されたら本手順は完了です。
-![image](https://user-images.githubusercontent.com/17098267/29482091-99a1f456-84c5-11e7-9e19-054d4ed79d1a.png)
+![image](https://user-images.githubusercontent.com/17098267/29482092-99b8c438-84c5-11e7-8731-ed9cc8369710.png)
