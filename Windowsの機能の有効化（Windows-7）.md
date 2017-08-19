@@ -30,7 +30,6 @@
 ![image](https://user-images.githubusercontent.com/17098267/29482313-196ff706-84ca-11e7-849d-ee7851f83be9.png)
   
 2.ダウンロードしたファイルを実行してください。
-![image](https://user-images.githubusercontent.com/17098267/29482315-19776ed2-84ca-11e7-906a-db53875df883.png)
   
 3.「同意する(A)」にチェックを付け、「インストール(I)」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29482314-1975c618-84ca-11e7-9d1c-2adb7a67cfb8.png)
