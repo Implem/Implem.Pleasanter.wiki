@@ -4,7 +4,7 @@
 ## Windowsの機能の有効化（Windows 7）
 1. [Windowsの機能の有効化](#section1)  
 2. [.NET Framework 4.6のインストール](#section2)  
-3. [ASP.NET 4.0のインストール](#section3)  
+3. [ASP.NET 4のインストール](#section3)  
 
 ## Windowsの機能の有効化<a name="section1">
 1.スタートボタンをクリックし、「コントロールパネル(P)」をクリックしてください。  
@@ -45,7 +45,7 @@
 5.「完了(F)」ボタンをクリックしてください。本手順は完了です。
 ![image](https://user-images.githubusercontent.com/17098267/29482312-196c009c-84ca-11e7-89f9-547489de675f.png)
 
-## ASP.NET 4.0のインストール<a name="section3">
+## ASP.NET 4のインストール<a name="section3">
 1.コマンドプロンプトを管理者として実行します。  
 スタートメニューを開き、「すべてのプログラム」-。「アクセサリ」-「コマンドプロンプト」を開いてください。  
 「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
