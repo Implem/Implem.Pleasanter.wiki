@@ -19,8 +19,6 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
   
 3.ダウンロードが完了するまで待ちます。 
 
-4.ダウンロードしたファイルを実行し、任意の場所に展開してください。
-
 ## SQL Server 2014 Express with Advanced Servicesのインストール<a name="section2">
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481772-355b13f6-84c0-11e7-8938-74800e1a049f.png)
