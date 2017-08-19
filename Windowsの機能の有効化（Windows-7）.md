@@ -27,19 +27,19 @@
 ## .NET Framework 4.6のインストール
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=48130>
-![image](https://user-images.githubusercontent.com/17098267/29482312-196c009c-84ca-11e7-89f9-547489de675f.png)
-  
-2.ダウンロードしたファイルを実行してください。
 ![image](https://user-images.githubusercontent.com/17098267/29482313-196ff706-84ca-11e7-849d-ee7851f83be9.png)
   
-3.「同意する(A)」にチェックを付け、「インストール(I)」ボタンをクリックしてください。
+2.ダウンロードしたファイルを実行してください。
 ![image](https://user-images.githubusercontent.com/17098267/29482315-19776ed2-84ca-11e7-906a-db53875df883.png)
-
-4.インストールが完了するまで待ちます。
+  
+3.「同意する(A)」にチェックを付け、「インストール(I)」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29482314-1975c618-84ca-11e7-9d1c-2adb7a67cfb8.png)
 
-5.「完了(F)」ボタンをクリックしてください。本手順は完了です。
+4.インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/17098267/29482316-19788a88-84ca-11e7-8cc2-2902afa0184b.png)
+
+5.「完了(F)」ボタンをクリックしてください。本手順は完了です。
+![image](https://user-images.githubusercontent.com/17098267/29482312-196c009c-84ca-11e7-89f9-547489de675f.png)
 
 ## ASP.NET 4.0のインストール
 1.コマンドプロンプトを管理者として実行します。スタートメニューを開き、「すべてのプログラム」をクリックしてください。「アクセサリ」-「コマンドプロンプト」を開いてください。「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
