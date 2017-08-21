@@ -33,6 +33,7 @@ https://github.com/Implem/Implem.Pleasanter
 |SaConnectionString|********|Microsoft Azure SQL Databaseの接続文字列。|
 |OwnerConnectionString|********|Microsoft Azure SQL Databaseの接続文字列。|
 |UserConnectionString|********|Microsoft Azure SQL Databaseの接続文字列。|
+
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097640/83570bc0-155c-11e6-9562-5a3e4feb9d9a.png)
 
 6.その他の設定を行う場合には下記の手順を実施してください。
