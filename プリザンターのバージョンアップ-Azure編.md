@@ -54,7 +54,5 @@ https://github.com/Implem/Implem.Pleasanter
 15.「接続」画面にパラメータが自動入力されるので、「次へ(X)」をクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097689/8f06ce72-155e-11e6-90da-730b2506abac.png)
 
-16.「設定」画面で「File Publish Options」を開き「Remove additional files at destination」にチェックを入れ、「発行(P)」をクリックしてください。  
+16.「設定」画面で「File Publish Options」を開き「Remove additional files at destination」にチェックを入れ、「発行(P)」をクリックしてください。以上で本手順は完了です。
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097695/e373af98-155e-11e6-9991-1326e064e679.png)
-
-17.以上で本手順は完了です。
