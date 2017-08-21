@@ -5,8 +5,8 @@ Microsoft Azureにインストールするには下記の手順を実施しま�
 * Microsoft Azure Web Appsが1インスタンス準備できている
 * Microsoft Azure SQL Databaseが1インスタンス準備できている
 * Microsoft Azure SQL Databaseの接続文字列が準備できている
-* Visual Studio 2015がインストールされたPCが準備できている
-* Visual Studio 2015にMicrosoft Azureを管理するためのアカウントの資格情報でログインしている
+* Visual Studio 2015/2017がインストールされたPCが準備できている
+* Visual Studio 2015/2017にMicrosoft Azureを管理するためのアカウントの資格情報でログインしている
 
 ## プリザンターのインストールおよび設定
 - [プリザンターのインストール Azure編](../wiki/プリザンターのインストール-Azure編)
