@@ -1,5 +1,5 @@
 # 概要
-Microsoft Azureへインストールするには下記の手順を実施します。  
+Microsoft Azureにインストールするには下記の手順を実施します。  
 
 ## 本手順の前提条件
 * Microsoft Azure Web Appsが1インスタンス準備できている
@@ -8,7 +8,7 @@ Microsoft Azureへインストールするには下記の手順を実施しま�
 * Visual Studio 2015がインストールされたPCが準備できている
 * Visual Studio 2015にMicrosoft Azureを管理するためのアカウントの資格情報でログインしている
 
-## プリザンターのセットアップおよび設定
+## プリザンターのインストールおよび設定
 - [プリザンターのインストール Azure編](../wiki/プリザンターのインストール-Azure編)
 - [LDAP認証の設定](../wiki/LDAP認証の設定)
 - [メールの設定](../wiki/メールの設定)
