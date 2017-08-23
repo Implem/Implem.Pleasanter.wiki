@@ -9,7 +9,8 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 2. [SQL Server 2016 Expressのインストール](#section2)  
 3. [SQL Server 2016 Expressの設定](#section3)  
 
-## SQL Server 2016 Expressのダウンロード<a name="section1">
+<a name="section1"></a>
+## SQL Server 2016 Expressのダウンロード
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-JP/download/details.aspx?id=54284>
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175292/3f04f720-3622-11e6-9b0a-07d362979a75.png)
@@ -28,7 +29,8 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 6.ダウンロードが完了するまで待ちます。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175315/462aca42-3623-11e6-8d56-7cd4317bd55d.png)
 
-## SQL Server 2016 Expressのインストール<a name="section2">
+<a name="section2"></a>
+## SQL Server 2016 Expressのインストール
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175320/b23d3abc-3623-11e6-9993-005cacb34d96.png)
   
@@ -66,7 +68,8 @@ SQL Server 2016 Expressはデータベースの最大容量が10GBに制限さ�
 
 12.コンピュータを再起動してください。
 
-## SQL Server 2016 Expressの設定<a name="section3">
+<a name="section3"></a>
+## SQL Server 2016 Expressの設定
 
 ### TCP/IPの有効化<a name="section3.1">
 1.Windows Server 2012 R2はスタートボタンをクリック、「Microsoft SQL Server 2016 Express」-「SQL Server 2016 Express 構成マネージャー」を起動してください。Windows10はWindowsキー+Rと操作し、ファイル名を指定して実行ダイアログを表示し「SQLServerManager13.msc」を実行してください。
