@@ -9,7 +9,8 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 2. [SQL Server 2014 Express with Advanced Servicesのインストール](#section2)  
 3. [SQL Server 2014 Express with Advanced Servicesの設定](#section3)  
 
-## SQL Server 2014 Express with Advanced Servicesのダウンロード<a name="section1">
+<a name="section1"></a>
+## SQL Server 2014 Express with Advanced Servicesのダウンロード
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=42299&lc=1041>
 ![image](https://user-images.githubusercontent.com/17098267/29481628-76877ef2-84be-11e7-8034-c48684b9ca1b.png)
@@ -19,7 +20,8 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
   
 3.ダウンロードが完了するまで待ちます。 
 
-## SQL Server 2014 Express with Advanced Servicesのインストール<a name="section2">
+<a name="section2"></a>
+## SQL Server 2014 Express with Advanced Servicesのインストール
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29481772-355b13f6-84c0-11e7-8938-74800e1a049f.png)
   
@@ -52,7 +54,8 @@ SQL Server 2014 Express with Advanced Servicesはデータベースの最大容�
 
 10.コンピュータを再起動してください。
 
-## SQL Server 2014 Express with Advanced Servicesの設定<a name="section3">
+<a name="section3"></a>
+## SQL Server 2014 Express with Advanced Servicesの設定
 
 ### TCP/IPの有効化<a name="section3.1">
 1.Windows7はWindowsキー+Rと操作し、ファイル名を指定して実行ダイアログを表示し「SQLServerManager12.msc」を実行してください。
