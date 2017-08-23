@@ -32,10 +32,10 @@ SQL Server 2016 Express with Advanced Servicesはデータベースの最大容�
 <a name="section2"></a>
 ## SQL Server 2016 Express with Advanced Servicesのインストール
 1.「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加します」をクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604331-1e72383a-8822-11e7-9b4a-0ea11cb16758.png)
+![image](https://user-images.githubusercontent.com/17098267/29604330-1e3e61c2-8822-11e7-91a5-bd853611eba8.png)
   
 2.「ライセンス条項に同意します。(A)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
-![image](https://user-images.githubusercontent.com/17098267/29604330-1e3e61c2-8822-11e7-91a5-bd853611eba8.png)
+![image](https://user-images.githubusercontent.com/17098267/29604331-1e72383a-8822-11e7-9b4a-0ea11cb16758.png)
   
 3.「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29604376-4765bf78-8822-11e7-965e-6a888bf39085.png)
@@ -47,19 +47,19 @@ SQL Server 2016 Express with Advanced Servicesはデータベースの最大容�
 ![image](https://user-images.githubusercontent.com/17098267/29604390-5139c95e-8822-11e7-89fd-b38f8edb0a2a.png)  
   
 5.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604409-64c5ab78-8822-11e7-8041-4faa3003664b.png)
+![image](https://user-images.githubusercontent.com/17098267/29604408-649f270a-8822-11e7-9fea-f3249975820c.png)
   
 6.「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604410-64de949e-8822-11e7-8ad9-614e694cfda2.png)
+![image](https://user-images.githubusercontent.com/17098267/29604409-64c5ab78-8822-11e7-8041-4faa3003664b.png)
   
 7.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604408-649f270a-8822-11e7-9fea-f3249975820c.png)
+![image](https://user-images.githubusercontent.com/17098267/29604410-64de949e-8822-11e7-8ad9-614e694cfda2.png)
 
 8.インストールが完了するまで待ちます。
-![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
+![image](https://user-images.githubusercontent.com/17098267/29604434-7c0cc8ca-8822-11e7-83f1-24ed8670b952.png)
 
 9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604434-7c0cc8ca-8822-11e7-83f1-24ed8670b952.png)
+![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
 
 10.コンピュータを再起動してください。
 
