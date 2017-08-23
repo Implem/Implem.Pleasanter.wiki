@@ -21,10 +21,10 @@ SQL Server 2016 Express with Advanced Servicesはデータベースの最大容�
 3.「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。
 
 4.「メディアのダウンロード」をクリックしてください。 
-![image](https://user-images.githubusercontent.com/17098267/29604017-1acea372-8821-11e7-88b6-eba6a5141a38.png)
+![image](https://user-images.githubusercontent.com/17098267/29605122-b59622ce-8824-11e7-81fb-4c6bc85cda85.png)
 
 5.「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604016-1acc4186-8821-11e7-9b66-99a3e2d22c15.png)
+![image](https://user-images.githubusercontent.com/17098267/29605120-b4aaa8f8-8824-11e7-9b4c-a1099a30be33.png)
 
 6.ダウンロードが完了するまで待ちます。 
 ![image](https://user-images.githubusercontent.com/17098267/29604014-1aa67938-8821-11e7-973e-2fa52cfa9f94.png)
