@@ -1,3 +1,4 @@
+<a name="top"></a>
 ## 概要
 本手順では、 **[国産オープンソースのWebデータベース「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** の動作に必要となるIISおよびASP.NETの有効化を行います。
 
@@ -6,7 +7,8 @@
 2. [.NET Framework 4.6のインストール](#section2)  
 3. [ASP.NET 4のインストール](#section3)  
 
-## Windowsの機能の有効化<a name="section1">
+<a name="section1"></a>
+## Windowsの機能の有効化
 1.スタートボタンをクリックし、「コントロールパネル(P)」をクリックしてください。  
 ![image](https://user-images.githubusercontent.com/17098267/29481362-5ded40b4-84bb-11e7-9319-e2ccaf6963b8.png)
 
@@ -29,7 +31,8 @@
 
 6.インストールが完了したら本手順は完了です。
 
-## .NET Framework 4.6のインストール<a name="section2">
+<a name="section2"></a>
+## .NET Framework 4.6のインストール
 1.以下のURLにアクセスし「ダウンロード」ボタンをクリックしてください。　　
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=48130>
 ![image](https://user-images.githubusercontent.com/17098267/29482313-196ff706-84ca-11e7-849d-ee7851f83be9.png)
@@ -45,7 +48,8 @@
 5.「完了(F)」ボタンをクリックしてください。本手順は完了です。
 ![image](https://user-images.githubusercontent.com/17098267/29482312-196c009c-84ca-11e7-89f9-547489de675f.png)
 
-## ASP.NET 4のインストール<a name="section3">
+<a name="section3"></a>
+## ASP.NET 4のインストール
 1.コマンドプロンプトを管理者として実行します。  
 スタートメニューを開き、「すべてのプログラム」-。「アクセサリ」-「コマンドプロンプト」を開いてください。  
 「コマンドプロンプト」を右クリックし、「管理者として実行（A）」をクリックしてください。
@@ -58,4 +62,4 @@
 ![image](https://user-images.githubusercontent.com/17098267/29482092-99b8c438-84c5-11e7-8731-ed9cc8369710.png)
 
 
-[<< 前の手順へ](../wiki/プリザンターの使い方マニュアル)  ↑トップに戻る  次の手順へ >>
+[<< 前の手順へ](../wiki/プリザンターをWindows-7にインストールする)    [↑トップに戻る](#top)    次の手順へ >>
