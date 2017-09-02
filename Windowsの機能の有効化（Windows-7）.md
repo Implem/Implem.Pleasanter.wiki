@@ -1,5 +1,5 @@
 ## 概要
-本手順では、 **[脱エクセルを実現する情報共有ツール「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** の動作に必要となるIISおよびASP.NETの有効化を行います。
+本手順では、 **[国産オープンソースのWebデータベース「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** の動作に必要となるIISおよびASP.NETの有効化を行います。
 
 ## Windowsの機能の有効化（Windows 7）
 1. [Windowsの機能の有効化](#section1)  
