@@ -63,5 +63,7 @@
 
 
 [<< 前の手順へ](../wiki/プリザンターをWindows-7にインストールする)　　[↑トップに戻る](#top)　　[次の手順へ >>](../wiki/SQL-Server-2014-Express-with-Advanced-Servicesのインストール及び設定)  
+  
 [一つ前に戻る](../wiki/プリザンターをWindows-7にインストールする)  
+  
 [トップページ](../wiki/プリザンターの使い方マニュアル)
