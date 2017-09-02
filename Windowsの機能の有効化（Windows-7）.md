@@ -62,4 +62,4 @@
 ![image](https://user-images.githubusercontent.com/17098267/29482092-99b8c438-84c5-11e7-8731-ed9cc8369710.png)
 
 
-[<< 前の手順へ](../wiki/プリザンターをWindows-7にインストールする) &emsp [↑トップに戻る](#top) &emsp [次の手順へ >>](../wiki/SQL-Server-2014-Express-with-Advanced-Servicesのインストール及び設定)
+[<< 前の手順へ](../wiki/プリザンターをWindows-7にインストールする)　　[↑トップに戻る](#top)　　[次の手順へ >>](../wiki/SQL-Server-2014-Express-with-Advanced-Servicesのインストール及び設定)
