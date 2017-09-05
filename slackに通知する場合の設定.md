@@ -5,7 +5,7 @@
 slackのユーザ登録およびチームの作成を行ってください。  
 https://slack.com/
 
-## WebHookの取得
+## Webhook URLの取得
 1.以下のURLを開いてください。  
 https://slack.com/services/new/incoming-webhook
 
@@ -20,7 +20,7 @@ https://slack.com/services/new/incoming-webhook
 ![image](https://user-images.githubusercontent.com/17098267/30056056-5637b78c-926c-11e7-88e1-5d43ed02b084.png)
 
 2.通知種別を「slack」、アドレスに「Webhook URL」を入力してください。その後、「追加」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/30056219-e19b2f34-926c-11e7-8826-1359eb32e46f.png)
+![image](https://user-images.githubusercontent.com/17098267/30056218-e19959ac-926c-11e7-8315-a21b2ab600b8.png)
 
 3.「更新」ボタンをクリックしてください。以上で本手順は完了です。
-![image](https://user-images.githubusercontent.com/17098267/30056218-e19959ac-926c-11e7-8315-a21b2ab600b8.png)
+![image](https://user-images.githubusercontent.com/17098267/30056219-e19b2f34-926c-11e7-8826-1359eb32e46f.png)
