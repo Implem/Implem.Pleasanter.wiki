@@ -6,7 +6,7 @@ chatworkのユーザ登録を行ってください。
 http://www.chatwork.com/ja/
 
 ## room IDおよびAPIトークンの取得
-1.chatworkにログインしてください。  
+chatworkにログインしてください。  
 http://www.chatwork.com/ja/
 
 ### room IDの取得
