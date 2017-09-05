@@ -28,10 +28,9 @@ http://www.chatwork.com/ja/
 ![image](https://user-images.githubusercontent.com/17098267/30058663-f6d9126c-9276-11e7-89f9-f40f19a71e27.png)
 
 2.通知種別で「chatwork」を選択してください。アドレスおよびトークンに以下を入力し、「追加」ボタンをクリックしてください。
-* アドレス  
-https://api.chatwork.com/v2/rooms/{room ID}/messages
-* トークン
-APIトークン
+* アドレス　→　https://api.chatwork.com/v2/rooms/{room ID}/messages  
+{room ID}部分を控えていたroom IDに置き換えてください。
+* トークン　→　控えていたAPIトークン
 ![image](https://user-images.githubusercontent.com/17098267/30058752-42ba1762-9277-11e7-9b78-dea4814b7c9e.png)
 
 3.「更新」ボタンをクリックしてください。以上で本手順は完了です。
