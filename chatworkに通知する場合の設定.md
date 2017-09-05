@@ -11,7 +11,7 @@ http://www.chatwork.com/ja/
 
 ### room IDの取得
 1.URLの#!ridより右の番号を控えてください。この番号がroom IDです。
-![image]()
+![image](https://user-images.githubusercontent.com/17098267/30058667-f70e70b0-9276-11e7-817f-93830b7955b3.png)
 
 ### APIトークンの取得
 1.画面右上のユーザ名をクリックし、動作設定を開いてください。
