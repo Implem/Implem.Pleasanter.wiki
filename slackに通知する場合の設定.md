@@ -1,11 +1,12 @@
-slackに通知する場合は以下の設定を行ってください。
+## 概要
+本手順では、 **[脱エクセルを実現する情報共有ツール「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** とslackの連携設定を行います。
 
 ## 前提条件
-slackのユーザ登録およびチームの作成を行ってください。
+slackのユーザ登録およびチームの作成を行ってください。  
 https://slack.com/
 
 ## WebHookの取得
-1.以下のURLを開いてください。
+1.以下のURLを開いてください。  
 https://slack.com/services/new/incoming-webhook
 
 2.通知先として設定するチャネルを選択し、「Add Incoming WebHooks integration」ボタンをクリックしてください。
