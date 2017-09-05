@@ -10,7 +10,7 @@ http://www.chatwork.com/ja/
 http://www.chatwork.com/ja/
 
 ### room IDの取得
-1.URLの#!ridより右の数字を控えてください。この数字がroom IDです。
+1.URLの#!ridより右の番号を控えてください。この番号がroom IDです。
 ![image]()
 
 ### APIトークンの取得
