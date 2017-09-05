@@ -31,6 +31,7 @@ http://www.chatwork.com/ja/
 * アドレス　→　https://api.chatwork.com/v2/rooms/{room ID}/messages  
 {room ID}部分は、控えていたroom IDに置き換えてください。
 * トークン　→　控えていたAPIトークン
+
 ![image](https://user-images.githubusercontent.com/17098267/30058752-42ba1762-9277-11e7-9b78-dea4814b7c9e.png)
 
 3.「更新」ボタンをクリックしてください。以上で本手順は完了です。
