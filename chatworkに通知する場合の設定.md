@@ -29,7 +29,7 @@ http://www.chatwork.com/ja/
 
 2.通知種別で「chatwork」を選択してください。アドレスおよびトークンに以下を入力し、「追加」ボタンをクリックしてください。
 * アドレス　→　https://api.chatwork.com/v2/rooms/{room ID}/messages  
-{room ID}部分を控えていたroom IDに置き換えてください。
+{room ID}部分は、控えていたroom IDに置き換えてください。
 * トークン　→　控えていたAPIトークン
 ![image](https://user-images.githubusercontent.com/17098267/30058752-42ba1762-9277-11e7-9b78-dea4814b7c9e.png)
 
