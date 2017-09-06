@@ -1,4 +1,4 @@
-SQL Server Management Studioのインストール
+# SQL Server Management Studioのインストール
 1. [SQL Server Management Studioのダウンロード](#section1)
 1. [SQL Server Management Studioのインストール](#section2)
 
