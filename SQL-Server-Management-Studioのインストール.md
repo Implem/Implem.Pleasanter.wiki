@@ -1,4 +1,5 @@
 # SQL Server Management Studioのインストール
+トラブル対応時などSQL Serverにアクセスが必要となる可能性がありますので、インストールしてください。
 1. [SQL Server Management Studioのダウンロード](#section1)
 1. [SQL Server Management Studioのインストール](#section2)
 
