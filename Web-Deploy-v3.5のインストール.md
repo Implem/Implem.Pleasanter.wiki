@@ -2,7 +2,8 @@
 1. [Web Deploy v3.5のダウンロード](#section1)
 1. [Web Deploy v3.5のインストール](#section2)
 
-## Web Deploy v3.5のダウンロード<a name="section1">
+<a name="section1"></a>
+## Web Deploy v3.5のダウンロード
 1.以下のURLにアクセスし、「ダウンロード」ボタンをクリックしてください。  
 <https://www.microsoft.com/ja-jp/download/details.aspx?id=39277>
 ![image](https://cloud.githubusercontent.com/assets/17098267/14981650/ab96a388-116b-11e6-98e7-80a9138fbe48.png)
@@ -13,7 +14,8 @@
 3.ダウンロードが開始されます。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14981658/b695d63c-116b-11e6-935d-a937d05efc26.png)
 
-## Web Deploy v3.5のインストール<a name="section2">
+<a name="section2"></a>
+## Web Deploy v3.5のインストール
 1.「次へ(N)」ボタンをクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933955/810ff9c6-0edb-11e6-9150-efdf9c509d6c.png)
   
