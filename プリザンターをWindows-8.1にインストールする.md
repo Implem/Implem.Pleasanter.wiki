@@ -5,6 +5,7 @@ Windows 8.1にインストールするには下記の手順を実施します。
 プリザンターをインストールするためには、下記のソフトウェアのインストールおよび設定が必要になります。
 - [Windowsの機能の有効化（Windows 8.1）](../wiki/Windowsの機能の有効化（Windows-8.1）)
 - [SQL Server 2016 Express with Advanced Servicesのインストールおよび設定](../wiki/SQL-Server-2016-Express-with-Advanced-Servicesのインストール及び設定)
+- [SQL Server Management Studioのインストール](../wiki/SQL-Server-Management-Studioのインストール)
 - [Web Deploy v3.5のインストール](../wiki/Web-Deploy-v3.5のインストール)
 
 ## プリザンターのインストールおよび設定
