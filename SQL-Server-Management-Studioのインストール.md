@@ -17,9 +17,9 @@ SQL Server Management Studioのインストール
 ![image](https://user-images.githubusercontent.com/17098267/30096373-0660f1b8-9313-11e7-9780-22653b09cb17.png)
   
 2.インストールが完了するまで待ちます。
-![image](https://user-images.githubusercontent.com/17098267/30096372-065ba7c6-9313-11e7-89a6-af845ecbd35c.png)
+![image](https://user-images.githubusercontent.com/17098267/30096371-063cbb04-9313-11e7-8bad-1b091d034a12.png)
   
 3.「再起動」ボタンをクリックし、再起動を行ってください。
-![image](https://user-images.githubusercontent.com/17098267/30096371-063cbb04-9313-11e7-8bad-1b091d034a12.png)
+![image](https://user-images.githubusercontent.com/17098267/30096372-065ba7c6-9313-11e7-89a6-af845ecbd35c.png)
   
 4.再起動が完了したら本手順は完了です。
