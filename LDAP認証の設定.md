@@ -1,3 +1,7 @@
+# 概要
+**[国産オープンソースのWebデータベース「プリザンター」](https://github.com/Implem/Implem.Pleasanter)** とActive Directory等のLDAPサービスと連携するための手順です。
+
+## 設定ファイルの編集
 1.Authentication.jsonを開いてください。  
 
 |環境|格納場所|
