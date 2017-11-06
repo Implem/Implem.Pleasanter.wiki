@@ -7,3 +7,12 @@
 |:--|:--|:--|
 |Description|例）"このSQLは・・・を実行します"|SQLの説明。動作には影響しません。|
 |Disabled|例）false|trueの場合は無効化され動作しません。|
+|SiteIdList|例）[2,3]|このSQLを実行するサイトのIDをカンマ区切りで指定します。|
+|IdList|例）[10,20,30]|このSQLを実行するレコードのIDをカンマ区切りで指定します。|
+|OnCreating|例）false|trueの場合レコード作成前に実行します。|
+|OnCreated|例）false|trueの場合レコード作成後に実行します。|
+|OnUpdating|例）false|trueの場合レコード更新前に実行します。|
+|OnUpdated|例）true|trueの場合レコード更新後に実行します。|
+|OnDeleting|例）false|trueの場合レコード削除前に実行します。|
+|OnDeleted|例）false|trueの場合レコード削除後に実行します。|
+|CommandText|例）"update [Issues] set ....."|実行するSQLを記述します。|
