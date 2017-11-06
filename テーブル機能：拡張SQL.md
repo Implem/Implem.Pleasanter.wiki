@@ -17,7 +17,7 @@
 |OnDeleted|例）false|trueの場合レコード削除後に実行します。|
 |CommandText|例）"update [Issues] set ....."|実行するSQLを記述します。|
 
-## CommandTextプレースホルダー
+## CommandTextに使用可能なプレースホルダー
 CommandText内の下記の記述はプレースホルダーとして置換されます。
 
 |プレースホルダー|値の例|説明|
