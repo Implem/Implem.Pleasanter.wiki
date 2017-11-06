@@ -26,5 +26,8 @@ CommandText内の下記の記述はプレースホルダーとして置換され
 |{{Id}}|例）10|レコードのIDに置換されます。|
 |{{Timestamp}}|例）20171106 09:00:00.000|フォームから投入されたレコード更新前のタイムスタンプに置換されます。OnUpdatingの場合のみ使用できます。レコードの更新競合のチェックに利用できます。|
 
+## サンプル
+設定ファイルのサンプルは[こちら](https://github.com/Implem/Implem.Pleasanter/blob/master/Implem.Pleasanter/App_Data/Parameters/ExtendedSqls/Sample.json.txt)。拡張子はjsonに変更して使用してください。
+
 ## 補足事項
 セキュリティ上の理由により拡張SQLはプリザンターの画面から設定できません。
