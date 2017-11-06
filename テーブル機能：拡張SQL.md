@@ -3,12 +3,12 @@
 ## 拡張SQLの設定方法
 .\Pleasanter\App_Data\Parameters\ExtendedSql\ 配下に以下の内容を含むjsonファイルを作成し、IISを再起動してください。ファイルの拡張子は必ずjsonにしてください。
 
-|パラメータ名|値|説明|
+|パラメータ名|値の例|説明|
 |:--|:--|:--|
 |Description|例）"このSQLは・・・を実行します"|SQLの説明。動作には影響しません。|
 |Disabled|例）false|trueの場合は無効化され動作しません。|
 |SiteIdList|例）[2,3]|このSQLを実行するサイトのIDをカンマ区切りで指定します。|
-|IdList|例）[10,20,30]|このSQLを実行するレコードのIDをカンマ区切りで指定します。|
+|IdList|例）[10,20,30]|このSQLを実行するレコードのIDをカンマ区切りで指定します。指定しない場合にはnullを設定します。|
 |OnCreating|例）false|trueの場合レコード作成前に実行します。|
 |OnCreated|例）false|trueの場合レコード作成後に実行します。|
 |OnUpdating|例）false|trueの場合レコード更新前に実行します。|
@@ -16,3 +16,12 @@
 |OnDeleting|例）false|trueの場合レコード削除前に実行します。|
 |OnDeleted|例）false|trueの場合レコード削除後に実行します。|
 |CommandText|例）"update [Issues] set ....."|実行するSQLを記述します。|
+
+## CommandTextプレースホルダー
+CommandText内の下記の記述はプレースホルダーとして置換されます。
+
+|プレースホルダー|値の例|説明|
+|:--|:--|:--|
+|{{SiteId}}|例）2|サイトIDに置換されます。|
+|{{Id}}|例）10|レコードのIDに置換されます。|
+|{{Timestamp}}|例）20171106 09:00:00.000|フォームから投入されたレコード更新前のタイムスタンプに置換されます。OnUpdatingの場合のみ使用できます。レコードの更新競合のチェックに利用できます。|
