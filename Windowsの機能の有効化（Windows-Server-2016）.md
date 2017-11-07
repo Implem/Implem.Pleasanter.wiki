@@ -8,13 +8,13 @@
 ![image](https://user-images.githubusercontent.com/17098267/32476618-d29bd76a-c3bb-11e7-97af-042f88d92e91.png)
 
 3.「開始する前に」画面が表示されるので「次へ(N)」ボタンをクリックしてください。  
-![image](snapcrab_ _2017-11-7_11-10-2_no-00" src="https://user-images.githubusercontent.com/17098267/32477185-a9dc8118-c3bf-11e7-9fa6-351ce03b65a5.png)
+![image](https://user-images.githubusercontent.com/17098267/32477185-a9dc8118-c3bf-11e7-9fa6-351ce03b65a5.png)
 
 4.「インストールの種類の選択」画面が表示されるので「次へ(N)」ボタンをクリックしてください。  
-![image](snapcrab_ _2017-11-7_11-10-42_no-00" src="https://user-images.githubusercontent.com/17098267/32477184-a9b4ac42-c3bf-11e7-82a4-bcfa1ea10793.png)
+![image](https://user-images.githubusercontent.com/17098267/32477184-a9b4ac42-c3bf-11e7-82a4-bcfa1ea10793.png)
 
 5.「サーバの選択」画面が表示されるので対象サーバを選択し「次へ(N)」ボタンをクリックしてください。  
-![image](src="https://user-images.githubusercontent.com/17098267/32477186-aa04439c-c3bf-11e7-8a70-042aef9e44e7.png)
+![image](https://user-images.githubusercontent.com/17098267/32477186-aa04439c-c3bf-11e7-8a70-042aef9e44e7.png)
 
 6.「サーバの役割の選択」画面が表示されるので「Webサーバ(IIS)」にチェックを入れてください。  
 ![image]()
