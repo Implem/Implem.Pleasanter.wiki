@@ -5,7 +5,7 @@
 1.「サーバマネージャー」を起動してください。
 
 2.「管理(M)」メニューを開き「役割と機能の追加」をクリックしてください。  
-![ws000000](https://user-images.githubusercontent.com/17098267/32476618-d29bd76a-c3bb-11e7-97af-042f88d92e91.png)
+![image](https://user-images.githubusercontent.com/17098267/32476618-d29bd76a-c3bb-11e7-97af-042f88d92e91.png)
 
 3.「開始する前に」画面が表示されるので「次へ(N)」ボタンをクリックしてください。  
 ![ws000001](https://cloud.githubusercontent.com/assets/12204265/15094771/3ab67490-14ea-11e6-8567-2628e8e760c5.PNG)
