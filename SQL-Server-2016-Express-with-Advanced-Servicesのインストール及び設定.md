@@ -67,7 +67,7 @@ SQL Server 2016 Express with Advanced Servicesはデータベースの最大容�
 ## SQL Server 2016 Express with Advanced Servicesの設定
 
 ### TCP/IPの有効化<a name="section3.1">
-1.Windows Server 2012 R2はスタートボタンをクリック、「Microsoft SQL Server 2016 Express」-「SQL Server 2016 Express 構成マネージャー」を起動してください。Windows8.1およびWindows10はWindowsキー+Rと操作し、ファイル名を指定して実行ダイアログを表示し「SQLServerManager13.msc」を実行してください。
+1.スタートボタンをクリック、「Microsoft SQL Server 2016」-「SQL Server 2016 構成マネージャー」を起動してください。
 
 2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択してください。その後、右ペインにて「TCP/IP」を右クリックし「有効化(E)」をクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175393/71bd102c-3626-11e6-94d0-9df1953ffaca.png)
