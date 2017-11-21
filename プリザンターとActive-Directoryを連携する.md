@@ -32,8 +32,8 @@
 |LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。※1|
 |LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。※2|
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
-|LdapSyncUser|例）"DomainUserName"|LDAPに接続する際のユーザ。|
-|LdapSyncPassword|例）"********"|LDAPに接続する際のパスワード。|
+|LdapSyncUser|例）"DomainUserName"|LDAPに接続する際に使用するユーザ。|
+|LdapSyncPassword|例）"********"|LDAPに接続する際に使用するユーザのパスワード。|
 
 ※1 正規表現に一致する最初の文字列が使用されます。nullの場合は文字列全体が使用されます。  
 ※2 検索パターンは下記のリファレンスに従って記述してください。  
