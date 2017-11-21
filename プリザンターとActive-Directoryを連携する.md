@@ -30,7 +30,7 @@
 |LdapLastNamePattern|例）null|ラストネームの文字の一部を取得する正規表現。|
 |LdapMailAddress|例）"mail"|ユーザのメールアドレスに使用する属性の名称。|
 |LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。|
-|LdapSyncPatterns|例）null|ユーザを検索するための検索パターン。|
+|LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。|
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
 |LdapSyncUser|例）"DomainUserName"|LDAPに接続する際のユーザ。|
 |LdapSyncPassword|例）"********"|LDAPに接続する際のパスワード。|
