@@ -19,20 +19,24 @@
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。（必須）|
 |LdapTenantId|1|変更不可。|
 |LdapDeptCode|例）"departmentNumber"|組織コードに使用する属性の名称。|
-|LdapDeptCodePattern|例）null|組織コードの文字の一部を取得する正規表現。|
+|LdapDeptCodePattern|例）null|組織コードの文字の一部を取得する正規表現。※1|
 |LdapDeptName|例）"department"|組織名に使用する属性の名称。|
-|LdapDeptNamePattern|例）null|組織名の文字の一部を取得する正規表現。|
+|LdapDeptNamePattern|例）null|組織名の文字の一部を取得する正規表現。※1|
 |LdapUserCode|例）"employeeNumber"|ユーザコードに使用する属性の名称。|
-|LdapUserCodePattern|例）null|ユーザコードの文字の一部を取得する正規表現。|
+|LdapUserCodePattern|例）null|ユーザコードの文字の一部を取得する正規表現。※1|
 |LdapFirstName|例）"givenName"|ファーストネームに使用する属性の名称。|
-|LdapFirstNamePattern|例）null|ファーストネームの文字の一部を取得する正規表現。|
+|LdapFirstNamePattern|例）null|ファーストネームの文字の一部を取得する正規表現。※1|
 |LdapLastName|例）"sn"|ラストネームに使用する属性の名称。|
-|LdapLastNamePattern|例）null|ラストネームの文字の一部を取得する正規表現。|
+|LdapLastNamePattern|例）null|ラストネームの文字の一部を取得する正規表現。※1|
 |LdapMailAddress|例）"mail"|ユーザのメールアドレスに使用する属性の名称。|
-|LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。|
-|LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。|
+|LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。※1|
+|LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。※2|
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
 |LdapSyncUser|例）"DomainUserName"|LDAPに接続する際のユーザ。|
 |LdapSyncPassword|例）"********"|LDAPに接続する際のパスワード。|
+
+※1 正規表現に一致する最初の文字列が使用されます。nullの場合は文字列全体が使用されます。  
+※2 検索パターンは下記のリファレンスに従って記述してください。  
+https://technet.microsoft.com/ja-jp/library/security/system.directoryservices.directorysearcher.filter(v=vs.85)?cs-save-lang=1&cs-lang=vb
 
 3.Windows環境の場合はIISを再起動してください。Microsoft Azure環境の場合は編集したソースコードをデプロイしてください。
