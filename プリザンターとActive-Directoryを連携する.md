@@ -15,6 +15,7 @@
 |:--|:--|:--|
 |Provider|LDAP|LDAPによる外部認証を使用。**（必須）**|
 |PasswordExpirationPeriod|0|LDAP認証の場合、本パラメータは無効のため0を指定。|
+|LdapParameters||以降のパラメータを配列として格納。複数のドメインを指定する事が可能。
 |LdapSearchRoot|例）<br>"LDAP://dc.example.local/<br>dc=example,dc=local"|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。**（必須）**|
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。**（必須）**|
 |NetBiosDomainName|例）"EXAMPLE"|ドメインのNetBios名。Windows認証によるシングルサインオンを行う場合には必須。|
