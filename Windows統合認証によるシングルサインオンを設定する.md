@@ -40,10 +40,9 @@
 ## Webconfigの修正
 1.Web.configを開いてください。  
 
-|環境|格納場所|
-|:--|:--|
-|Windows|%SystemRoot%\inetpub\wwwroot\pleasanter|
-|Microsoft Azure|.\Implem.Pleasanter\|
+|格納場所|
+|:--|
+|%SystemRoot%\inetpub\wwwroot\pleasanter|
 
 2.下記のとおりファイルを編集し保存してください。
 
