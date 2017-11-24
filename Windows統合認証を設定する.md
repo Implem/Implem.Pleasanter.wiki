@@ -45,7 +45,7 @@
 |Windows|%SystemRoot%\inetpub\wwwroot\pleasanter|
 |Microsoft Azure|.\Implem.Pleasanter\|
 
-3.下記のとおりファイルを編集し保存してください。
+2.下記のとおりファイルを編集し保存してください。
 
 |パラメータ名|値|
 |:--|:--|
