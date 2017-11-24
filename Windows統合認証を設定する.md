@@ -28,13 +28,14 @@
 ![image](https://user-images.githubusercontent.com/17098267/33196793-e267b1a2-d124-11e7-9db6-e45bc37f2b12.png)
 
 ## Windows 認証の有効化
-1.「インターネットインフォメーションサービス(IIS)マネージャー」を起動します。
+1.「インターネット インフォメーション サービス(IIS)マネージャー」を起動します。
+![image](https://user-images.githubusercontent.com/17098267/33196976-c394c07a-d125-11e7-8e91-8a1ed26008b8.png)
 
-2.左ペインにて「サイト」-「Default Web Site」-「pleasanter」をクリックしてください。
-
-3.中央ペインにて「認証」をクリックしてください。
+2.左ペインにて「サイト」-「Default Web Site」-「pleasanter」をクリックしてください。その後、中央ペインにて「認証」をクリックしてください。
+![image](https://user-images.githubusercontent.com/17098267/33196993-e9f83e2c-d125-11e7-98d2-52ca4009ea41.png)
 
 4.「Windows 認証」を"有効"。それ以外を"無効"にします。
+![image](https://user-images.githubusercontent.com/17098267/33197005-0e371f9c-d126-11e7-973c-5009f467642c.png)
 
 ## Webconfigの修正
 1.下記のフォルダを開きます。
