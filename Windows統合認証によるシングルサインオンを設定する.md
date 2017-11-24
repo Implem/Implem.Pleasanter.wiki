@@ -1,5 +1,9 @@
-# 概要
-# Windows統合認証を設定
+# Windows統合認証によるシングルサインオンを設定
+1. [Windows認証のインストール](#section1) 
+2. [Windows認証の有効化](#section2) 
+3. [Webconfigの修正](#section3) 
+
+<a name="section1"></a>
 ## Windows認証のインストール
 1.「サーバマネージャー」を起動してください。
 
@@ -27,7 +31,8 @@
 9.インストールの完了後、「閉じる」ボタンをクリックしてください。本手順は完了です。
 ![image](https://user-images.githubusercontent.com/17098267/33196793-e267b1a2-d124-11e7-9db6-e45bc37f2b12.png)
 
-## Windows 認証の有効化
+<a name="section2"></a>
+## Windows認証の有効化
 1.「インターネット インフォメーション サービス(IIS)マネージャー」を起動します。
 ![image](https://user-images.githubusercontent.com/17098267/33196976-c394c07a-d125-11e7-8e91-8a1ed26008b8.png)
 
@@ -37,6 +42,7 @@
 4.「Windows 認証」を"有効"。それ以外を"無効"にします。
 ![image](https://user-images.githubusercontent.com/17098267/33197005-0e371f9c-d126-11e7-973c-5009f467642c.png)
 
+<a name="section3"></a>
 ## Webconfigの修正
 1.Web.configを開いてください。  
 
