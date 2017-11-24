@@ -1,3 +1,5 @@
+Active Directoryからユーザ情報を同期する方法は下記のとおりです。
+
 # 手動で実行する方法
 ブラウザのURL欄に以下のコマンドを入力することで、任意のタイミングでLDAP同期処理を行うことができます。  
 http://localhost/pleasanter/syncbyldap
