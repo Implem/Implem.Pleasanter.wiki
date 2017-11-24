@@ -1,6 +1,9 @@
 # 概要
 Active Directoryがある環境では、認証統合を行う事が可能です。また、クライアントPCがドメインに参加している場合、Windows統合認証により、シングルサインオンを実現する事が可能です。
 
+# 前提となる設定
+- [プリザンターとActive Directoryを連携する](../wiki/プリザンターとActive-Directoryを連携する)
+
 # Windows統合認証によるシングルサインオンを設定
 1. [Windows認証のインストール](#section1) 
 2. [Windows認証の有効化](#section2) 
