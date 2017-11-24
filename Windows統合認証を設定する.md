@@ -50,6 +50,6 @@
 |パラメータ名|値|
 |:--|:--|
 |authentication mode|Windows|
-||form loginUrl|削除|
+|form loginUrl|削除|
 
 ![image](https://user-images.githubusercontent.com/17098267/33197365-3d587ec2-d128-11e7-8830-eceebd456dd6.png)
