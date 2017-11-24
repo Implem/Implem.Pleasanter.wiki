@@ -38,8 +38,18 @@
 ![image](https://user-images.githubusercontent.com/17098267/33197005-0e371f9c-d126-11e7-973c-5009f467642c.png)
 
 ## Webconfigの修正
-1.下記のフォルダを開きます。
+1.Web.configを開いてください。  
 
-2.メモ帳などで「Web.config」を開きます。
+|環境|格納場所|
+|:--|:--|
+|Windows|%SystemRoot%\inetpub\wwwroot\pleasanter|
+|Microsoft Azure|.\Implem.Pleasanter\|
 
-3.下記の項目を修正します。
+3.下記のとおりファイルを編集し保存してください。
+
+|パラメータ名|値|
+|:--|:--|
+|authentication mode|Windows|
+||form loginUrl|削除|
+
+![image](https://user-images.githubusercontent.com/17098267/33197365-3d587ec2-d128-11e7-8830-eceebd456dd6.png)
