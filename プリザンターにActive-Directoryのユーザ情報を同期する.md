@@ -12,7 +12,8 @@ http://ServerName/pleasanter/users/syncbyldap
 タスクスケジューラを使用し定期的にActive Directoryの情報を同期する設定を行えば、最新の人事データをプリザンターに取り込む事が可能です。
 
 ## スクリプトの設置
-C:\inetpub\wwwroot\Pleasanter\Tools\SyncByLdap.ps1をD:\Tools等任意のフォルダにコピーします。
+下記のファイルの内容をD:\Tools等任意のフォルダにコピーします。
+https://github.com/Implem/Implem.Pleasanter/blob/master/Implem.Pleasanter/Tools/SyncByLdap.ps1
 
 ## タスクスケジューラの設定
 タスクの作成画面で下記の設定を行ってください。タスクを作成したら、タスクを右クリックして実行してください。
