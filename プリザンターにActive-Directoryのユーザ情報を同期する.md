@@ -6,7 +6,7 @@
 
 # 実行方法
 ブラウザのURL欄に以下のコマンドを入力することで、LDAP同期処理を行うことができます。ServerNameは実行環境に合わせて変更してください。  
-http://ServerName/pleasanter/syncbyldap
+http://ServerName/pleasanter/users/syncbyldap
 
 # 定期的に同期するための設定
 タスクスケジューラを使用し定期的にActive Directoryの情報を同期する設定を行えば、最新の人事データをプリザンターに取り込む事が可能です。
