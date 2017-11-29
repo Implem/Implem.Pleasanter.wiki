@@ -15,8 +15,7 @@
 * 静的なコンテンツ
 * ASP.NET 4.6
   
-![image](https://cloud.githubusercontent.com/assets/12204265/15141882/493d6d80-16dd-11e6-9f5e-f0d4d067c0ef.png)
-![image](https://cloud.githubusercontent.com/assets/12204265/15141883/49715d16-16dd-11e6-9883-00cc66870717.png)
+![image](https://user-images.githubusercontent.com/17098267/33359985-eee525c4-d514-11e7-8c74-f72690d68c97.png)
   
 5.「Windows Update からファイルをダウンロードする」をクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933788/f5e7a020-0ed4-11e6-99cd-39ebf3272e04.png)
