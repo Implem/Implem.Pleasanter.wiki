@@ -11,8 +11,8 @@
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933771/ac41fc9a-0ed4-11e6-872a-e023bf7e1c66.png)
   
 4.以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-* .NET Framework 3.5
 * インターネットインフォメーションサービス
+* 静的なコンテンツ
 * ASP.NET 4.6
   
 ![image](https://cloud.githubusercontent.com/assets/12204265/15141882/493d6d80-16dd-11e6-9f5e-f0d4d067c0ef.png)
