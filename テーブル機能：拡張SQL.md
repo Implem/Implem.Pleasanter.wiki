@@ -24,14 +24,14 @@
 ## CommandTextに使用可能なプレースホルダー
 CommandText内の下記の記述はプレースホルダーとして置換されます。
 
-## CommandTextを外部ファイルから読み込む
-jsonファイルと同じディレクトリに、jsonファイルに拡張子.sqlを追加したテキストファイルを作成すると、CommandTextを外部ファイルから読み込む事が可能です。sample.jsonの外部ファイルのファイル名はsample.json.sqlです。
-
 |プレースホルダー|値の例|説明|
 |:--|:--|:--|
 |{{SiteId}}|例）2|サイトIDに置換されます。|
 |{{Id}}|例）10|レコードのIDに置換されます。|
 |{{Timestamp}}|例）20171106 09:00:00.000|フォームから投入されたレコード更新前のタイムスタンプに置換されます。OnUpdatingの場合のみ使用できます。レコードの更新競合のチェックに利用できます。|
+
+## CommandTextを外部ファイルから読み込む
+jsonファイルと同じディレクトリに、jsonファイルに拡張子.sqlを追加したテキストファイルを作成すると、CommandTextを外部ファイルから読み込む事が可能です。sample.jsonの外部ファイルのファイル名はsample.json.sqlです。
 
 ## サンプル
 設定ファイルのサンプルは[こちら](https://github.com/Implem/Implem.Pleasanter/blob/master/Implem.Pleasanter/App_Data/Parameters/ExtendedSqls/Sample.json.txt)。拡張子はjsonに変更して使用してください。
