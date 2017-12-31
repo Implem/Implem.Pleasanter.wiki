@@ -15,6 +15,10 @@
 |OnUpdated|例）true|trueの場合レコード更新後に実行します。|
 |OnDeleting|例）false|trueの場合レコード削除前に実行します。|
 |OnDeleted|例）false|trueの場合レコード削除後に実行します。|
+|OnBulkDeleting|例）false|trueの場合レコード一括削除前に実行します。|
+|OnBulkDeleted|例）false|trueの場合レコード一括削除後に実行します。|
+|OnImporting|例）false|trueの場合レコードインポート前に実行します。|
+|OnImported|例）false|trueの場合レコードインポート後に実行します。|
 |CommandText|例）"update [Issues] set ....."|実行するSQLを記述します。|
 
 ## CommandTextに使用可能なプレースホルダー
