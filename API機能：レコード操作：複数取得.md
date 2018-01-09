@@ -1,11 +1,11 @@
 APIを使用して既存の複数のレコードを取得する事ができます。
 
 ## URL
-下記のURLを使用します。{Id}は取得するレコードのIDに置換してください。
-http://servername/pleasanter/api_items/{Id}/delete
+下記のURLを使用します。{SiteId}はレコードを取得するテーブルのサイトIDに置換してください。  
+http://servername/pleasanter/api_items/{SiteId}/get
 
 ## リクエスト
-HTTP postで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
+HTTP POSTで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
 
     {
         "ApiKey": "XXXXXXXXXX..."
