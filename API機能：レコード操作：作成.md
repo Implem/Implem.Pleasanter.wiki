@@ -1,7 +1,7 @@
 APIを使用して新規にレコードを作成する事ができます。
 
 ## URL
-下記のURLを使用します。{SiteId}はレコードを作成するテーブルのサイトIDに置換してください。
+下記のURLを使用します。{SiteId}はレコードを作成するテーブルのサイトIDに置換してください。  
 http://servername/pleasanter/api_items/{SiteId}/create
 
 ## リクエスト
