@@ -5,7 +5,7 @@ APIを使用して既存のレコードを取得する事ができます。
 http://servername/pleasanter/api_items/{Id}/delete
 
 ## リクエスト
-HTTP postで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
+HTTP POSTで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
 
     {
         "ApiKey": "XXXXXXXXXX..."
