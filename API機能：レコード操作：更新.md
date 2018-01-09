@@ -5,7 +5,7 @@ APIを使用して既存のレコードを更新する事ができます。
 http://servername/pleasanter/api_items/{Id}/update
 
 ## リクエスト
-下記の形式のjsonデータをUTF-8で送付してください。jsonデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
+下記の形式のjsonデータをUTF-8で送信してください。jsonデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
 
     {
         "ApiKey": "XXXXXXXXXX...",
