@@ -5,7 +5,7 @@ APIを使用してレコードを作成する事ができます。
 http://servername/pleasanter/api_items/2/create
 
 ## リクエスト
-下記の形式のjsonデータをUTF-8で送付してください。登録するデータのレイアウトは[こちら](../../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
+下記の形式のjsonデータをUTF-8で送付してください。登録するデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
 {
     "ApiKey": "XXXXXXXXXX...",
     "Title": "新機能XXを開発する",
