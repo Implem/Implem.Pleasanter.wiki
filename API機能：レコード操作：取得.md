@@ -16,9 +16,10 @@ HTTP postで下記の形式のjsonデータを送信してください。文字�
 
     {
         "StatusCode": 200,
-        "Response": 
-        {
-            IssueId: 12345,
-            Title: ""
-        }
+        "Response": [
+            {
+                IssueId: 12345,
+                Title: ""
+            },
+        ]
     }
