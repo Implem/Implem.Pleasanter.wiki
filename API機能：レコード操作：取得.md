@@ -12,14 +12,14 @@ HTTP postで下記の形式のjsonデータを送信してください。文字�
     }
 
 ## レスポンス
-下記の形式のjsonデータが返却されます。
+下記の形式のjsonデータが返却されます。Response部分のデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
 
     {
         "StatusCode": 200,
         "Response": [
             {
-                IssueId: 12345,
-                Title: ""
-            },
+                "IssueId": 12345,
+                "Title": "新機能XXを開発する"
+            }
         ]
     }
