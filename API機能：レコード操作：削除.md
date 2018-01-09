@@ -1,7 +1,7 @@
 APIを使用して既存のレコードを削除する事ができます。
 
 ## URL
-下記のURLを使用します。{Id}は削除するレコードのIDに置換してください。
+下記のURLを使用します。{Id}は削除するレコードのIDに置換してください。  
 http://servername/pleasanter/api_items/{Id}/delete
 
 ## リクエスト
