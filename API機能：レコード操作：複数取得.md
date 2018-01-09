@@ -8,7 +8,8 @@ http://servername/pleasanter/api_items/{SiteId}/get
 HTTP POSTで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
 
     {
-        "ApiKey": "XXXXXXXXXX..."
+        "ApiKey": "XXXXXXXXXX...",
+        "Offset": 0
     }
 
 ## レスポンス
@@ -16,18 +17,24 @@ HTTP POSTで下記の形式のjsonデータを送信してください。文字�
 
     {
         "StatusCode": 200,
-        "Response": [
-            {
-                "IssueId": 12345,
-                "Title": "新機能XXを開発する"
-            },
-            {
-                "IssueId": 12346,
-                "Title": "新機能YYを開発する"
-            },
-            {
-                "IssueId": 12347,
-                "Title": "新機能ZZを開発する"
-            }
-        ]
+        "Response":
+        {
+            "Offset": 0,
+            "PageSize": 200,
+            "TotalCount": 3,
+            "Data": [
+                {
+                    "IssueId": 12345,
+                    "Title": "新機能XXを開発する"
+                },
+                {
+                    "IssueId": 12346,
+                    "Title": "新機能YYを開発する"
+                },
+                {
+                    "IssueId": 12347,
+                    "Title": "新機能ZZを開発する"
+                }
+            ]
+        }
     }
