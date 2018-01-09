@@ -19,5 +19,5 @@ HTTP POSTで下記の形式のjsonデータを送信してください。文字�
     {
         "Id": 12345,
         "StatusCode": 200,
-        "CompletionTime": "\"新機能XXを開発する\" を作成しました。"
+        "Message": "\"新機能XXを開発する\" を作成しました。"
     }
