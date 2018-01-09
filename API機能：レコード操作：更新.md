@@ -1,16 +1,14 @@
-APIを使用して既存のレコードを更新する事ができます。
+APIを使用して既存のレコードを削除する事ができます。
 
 ## URL
-下記のURLを使用します。{Id}は更新するレコードのIDに置換してください。
-http://servername/pleasanter/api_items/{Id}/update
+下記のURLを使用します。{Id}は削除するレコードのIDに置換してください。
+http://servername/pleasanter/api_items/{Id}/delete
 
 ## リクエスト
-下記の形式のjsonデータをUTF-8で送信してください。jsonデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Models/Issues/IssueApiModel.cs)を参照してください。
+HTTP postで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。
 
     {
-        "ApiKey": "XXXXXXXXXX...",
-        "Title": "新機能XXを開発する",
-        "CompletionTime": "2018/6/30"
+        "ApiKey": "XXXXXXXXXX..."
     }
 
 ## レスポンス
@@ -19,5 +17,5 @@ http://servername/pleasanter/api_items/{Id}/update
     {
         "Id": 12345,
         "StatusCode": 200,
-        "CompletionTime": "\"新機能XXを開発する\" を更新しました。"
+        "CompletionTime": "\"新機能XXを開発する\" を削除しました。"
     }
