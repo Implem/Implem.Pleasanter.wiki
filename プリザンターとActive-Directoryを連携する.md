@@ -34,7 +34,7 @@
 |LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。※1|
 |LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。※2|
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
-|LdapSyncUser|例）"DomainUserName"|LDAPに接続する際に使用するユーザ。|
+|LdapSyncUser|例）"DomainUserName"|LDAPに接続する際に使用するユーザ名。ドメイン名は不要です。|
 |LdapSyncPassword|例）"********"|LDAPに接続する際に使用するユーザのパスワード。|
 
 ※1 正規表現に一致する最初の文字列が使用されます。nullの場合は文字列全体が使用されます。  
@@ -42,3 +42,7 @@
 https://technet.microsoft.com/ja-jp/library/security/system.directoryservices.directorysearcher.filter(v=vs.85)?cs-save-lang=1&cs-lang=vb
 
 3.Windows環境の場合はIISを再起動してください。Microsoft Azure環境の場合は編集したソースコードをデプロイしてください。
+
+## トラブルシューティング
+### ログイン時にアプリケーションエラーが発生する場合
+jsonファイルの形式に誤りがある可能性がございます。文字列がダブルクォートで囲まれていない場合、パラメータ間がカンマで区切られていない場合、円記号がエスケープされていない場合、jsonファイルの読み込みに失敗し、ログインが行えない状況となります。jsonチェッカー等で形式の不備が無い事を確認してください。
