@@ -71,7 +71,7 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 ![image](https://user-images.githubusercontent.com/12204265/36057976-dbe5182a-0e59-11e8-8c85-18a7c5f8c30a.png)
 
 1. 正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
-![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
+![image](https://user-images.githubusercontent.com/12204265/36058011-e547fbd4-0e5a-11e8-8645-932f87460022.png)
 
 1. コンピュータを再起動してください。
 
