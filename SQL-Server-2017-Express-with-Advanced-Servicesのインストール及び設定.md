@@ -15,13 +15,13 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 <https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads>
 ![image](https://user-images.githubusercontent.com/12204265/36057182-9597b57c-0e4e-11e8-84b0-c89668562a64.png)
 
-2.「実行(R)」ボタンをクリックしてください。 
-![image](https://user-images.githubusercontent.com/17098267/29604015-1aca15d2-8821-11e7-9491-06150286759f.png)
+2.ファイルのダウンロードが完了したら「実行(R)」ボタンをクリックしてください。 
+![image](https://user-images.githubusercontent.com/12204265/36057205-df6daeae-0e4e-11e8-854b-6ac3675cfcce.png)
   
 3.「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。
 
 4.「メディアのダウンロード」をクリックしてください。 
-![image](https://user-images.githubusercontent.com/17098267/29605122-b59622ce-8824-11e7-81fb-4c6bc85cda85.png)
+![image](https://user-images.githubusercontent.com/12204265/36057223-06fc1910-0e4f-11e8-857d-5cdb293aeadb.png)
 
 5.「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29605120-b4aaa8f8-8824-11e7-9b4c-a1099a30be33.png)
