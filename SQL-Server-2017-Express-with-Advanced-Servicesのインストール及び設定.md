@@ -61,14 +61,14 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. 「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057532-9a52731e-0e52-11e8-8337-b48fce928fb7.png)
 
-1. 「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604409-64c5ab78-8822-11e7-8041-4faa3003664b.png)
+1. 「次へ(N)>」ボタンをクリックしてください。  
+![image](https://user-images.githubusercontent.com/12204265/36057953-7a24c7b6-0e59-11e8-8774-efc0c7e52641.png)
   
-1. 「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604410-64de949e-8822-11e7-8ad9-614e694cfda2.png)
+1. 「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。  
+![image](https://user-images.githubusercontent.com/12204265/36057966-adf1f06e-0e59-11e8-82a2-1059cd77b3e0.png)
 
 1. インストールが完了するまで待ちます。  
-![image](https://user-images.githubusercontent.com/17098267/29604434-7c0cc8ca-8822-11e7-83f1-24ed8670b952.png)
+![image](https://user-images.githubusercontent.com/12204265/36057976-dbe5182a-0e59-11e8-8c85-18a7c5f8c30a.png)
 
 1. 正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
