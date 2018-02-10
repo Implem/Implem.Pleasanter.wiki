@@ -52,15 +52,15 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. 「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057451-a0632f56-0e51-11e8-944d-b131078451bd.png)
 
-1. 以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。  
-* 「インスタンス機能」-「データベース エンジン サービス」
-* 「インスタンス機能」-「データベース エンジン サービス」-「検索のためのフルテキスト抽出とセマンティック抽出」
+1. 「インストール ルール」の画面で「次へ(N)」をクリックしてください。  
+![image](https://user-images.githubusercontent.com/12204265/36057490-2665c5f0-0e52-11e8-8290-7191b7ef1448.png)
 
-![image](https://user-images.githubusercontent.com/17098267/29604390-5139c95e-8822-11e7-89fd-b38f8edb0a2a.png)  
+1. 「データベース エンジン サービス」および「検索のためのフルテキスト抽出とセマンティック抽出」のみにチェックを行い「次へ(N)>」ボタンをクリックしてください。  
+![image](https://user-images.githubusercontent.com/12204265/36057513-6a4ffe70-0e52-11e8-9c69-5df9936bf161.png)
   
-5.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29604408-649f270a-8822-11e7-9fea-f3249975820c.png)
-  
+5.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
+![image](https://user-images.githubusercontent.com/12204265/36057532-9a52731e-0e52-11e8-8337-b48fce928fb7.png)
+
 6.「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29604409-64c5ab78-8822-11e7-8041-4faa3003664b.png)
   
