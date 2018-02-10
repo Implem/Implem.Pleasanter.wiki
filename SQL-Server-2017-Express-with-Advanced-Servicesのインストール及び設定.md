@@ -64,7 +64,7 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. 「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057953-7a24c7b6-0e59-11e8-8774-efc0c7e52641.png)
   
-1. 「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。  
+1. 「混合モード(SQL Server 認証と Windows 認証)(M)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057966-adf1f06e-0e59-11e8-82a2-1059cd77b3e0.png)
 
 1. インストールが完了するまで待ちます。  
