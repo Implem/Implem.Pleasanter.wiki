@@ -12,7 +12,7 @@
 
 <a name="section2"></a>
 ## Web Deploy v3.6のインストール
-1.　「次へ(N)」ボタンをクリックしてください。  
+1. 「次へ(N)」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36060348-1bcb9a3c-0e8b-11e8-959a-930533ad6b57.png)
   
 1. 「使用許諾契約書に同意します(A)」にチェックを付け、「次へ(N)」ボタンをクリックしてください。  
