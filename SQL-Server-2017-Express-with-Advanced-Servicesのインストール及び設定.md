@@ -58,22 +58,22 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. 「データベース エンジン サービス」および「検索のためのフルテキスト抽出とセマンティック抽出」のみにチェックを行い「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057513-6a4ffe70-0e52-11e8-9c69-5df9936bf161.png)
   
-5.「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
+1. 「既定のインスタンス(D)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057532-9a52731e-0e52-11e8-8337-b48fce928fb7.png)
 
-6.「次へ(N)>」ボタンをクリックしてください。
+1. 「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29604409-64c5ab78-8822-11e7-8041-4faa3003664b.png)
   
-7.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
+1. 「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29604410-64de949e-8822-11e7-8ad9-614e694cfda2.png)
 
-8.インストールが完了するまで待ちます。  
+1. インストールが完了するまで待ちます。  
 ![image](https://user-images.githubusercontent.com/17098267/29604434-7c0cc8ca-8822-11e7-83f1-24ed8670b952.png)
 
-9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
+1. 正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
 
-10.コンピュータを再起動してください。
+1. コンピュータを再起動してください。
 
 <a name="section3"></a>
 ## SQL Server 2017 Express with Advanced Servicesの設定
