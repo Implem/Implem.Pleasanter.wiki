@@ -11,7 +11,7 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 
 <a name="section1"></a>
 ## SQL Server 2017 Express with Advanced Servicesのダウンロード
-1.以下のURLにアクセスしExpress エディションの「今すぐダウンロード」ボタンをクリックしてください。　　
+1.以下のURLにアクセスしExpress エディションの「今すぐダウンロード」ボタンをクリックしてください。  
 <https://www.microsoft.com/ja-jp/sql-server/sql-server-downloads>
 ![image](https://user-images.githubusercontent.com/12204265/36057182-9597b57c-0e4e-11e8-84b0-c89668562a64.png)
 
