@@ -14,10 +14,10 @@
 
 <a name="section2"></a>
 ## SQL Server Management Studioのインストール
-1.「インストール」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/30096373-0660f1b8-9313-11e7-9780-22653b09cb17.png)
+1. 「インストール」ボタンをクリックしてください  
+![image](https://user-images.githubusercontent.com/12204265/36058528-49edefe8-0e66-11e8-9357-240c2602ab51.png)
   
-2.インストールが完了するまで待ちます。
+1. インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/17098267/30096371-063cbb04-9313-11e7-8bad-1b091d034a12.png)
   
 3.「再起動」ボタンをクリックし、再起動を行ってください。
