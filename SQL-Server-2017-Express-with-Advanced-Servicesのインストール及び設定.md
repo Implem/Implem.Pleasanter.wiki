@@ -6,8 +6,8 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 
 ## SQL Server 2017 Express with Advanced Servicesのインストールおよび設定
 1. [SQL Server 2017 Express with Advanced Servicesのダウンロード](#section1)  
-2. [SQL Server 2017 Express with Advanced Servicesのインストール](#section2)  
-3. [SQL Server 2017 Express with Advanced Servicesの設定](#section3)  
+1. [SQL Server 2017 Express with Advanced Servicesのインストール](#section2)  
+1. [SQL Server 2017 Express with Advanced Servicesの設定](#section3)  
 
 <a name="section1"></a>
 ## SQL Server 2017 Express with Advanced Servicesのダウンロード
@@ -18,18 +18,19 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. ファイルのダウンロードが完了したら「実行(R)」ボタンをクリックしてください。 
 ![image](https://user-images.githubusercontent.com/12204265/36057205-df6daeae-0e4e-11e8-854b-6ac3675cfcce.png)
   
-3.「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。
+1. 「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。
 
-4.「メディアのダウンロード(D)」をクリックしてください。 
+1. 「メディアのダウンロード(D)」をクリックしてください。 
 ![image](https://user-images.githubusercontent.com/12204265/36057223-06fc1910-0e4f-11e8-857d-5cdb293aeadb.png)
 
-5.「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
+1. 「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/12204265/36057236-2b8e4668-0e4f-11e8-9881-cced5c74598f.png)
 
-6.ダウンロードが完了するまで待ちます。 
+1. ダウンロードが完了するまで待ちます。 
 ![image](https://user-images.githubusercontent.com/12204265/36057269-6e4a5924-0e4f-11e8-997e-2939b5019e27.png)
 
-
+1. 「ダウンロードに成功しました。」と表示されたら「フォルダーを開く」ボタンをクリックしてください。
+![image](https://user-images.githubusercontent.com/12204265/36057332-184e2ea0-0e50-11e8-9bbb-05e9d68345b6.png)
 
 <a name="section2"></a>
 ## SQL Server 2017 Express with Advanced Servicesのインストール
