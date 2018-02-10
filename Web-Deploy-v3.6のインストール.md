@@ -12,17 +12,17 @@
 
 <a name="section2"></a>
 ## Web Deploy v3.6のインストール
-1.　「次へ(N)」ボタンをクリックしてください。
+1.　「次へ(N)」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36060348-1bcb9a3c-0e8b-11e8-959a-930533ad6b57.png)
   
-1. 「使用許諾契約書に同意します(A)」にチェックを付け、「次へ(N)」ボタンをクリックしてください。
+1. 「使用許諾契約書に同意します(A)」にチェックを付け、「次へ(N)」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36060363-4c2a1438-0e8b-11e8-87d0-b8c22b3f5575.png)
    
-1. 「標準(T)」をクリックしてください。
+1. 「標準(T)」をクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36060366-66ea8ff0-0e8b-11e8-8eb1-78356c8de00c.png)
   
-1. 「インストール(I)」ボタンをクリックしてください。
+1. 「インストール(I)」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36060369-7aaea684-0e8b-11e8-906a-af403f9ea31b.png)
   
-1. 「完了(F)」ボタンをクリックしてください。
+1. 「完了(F)」ボタンをクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933961/96f7fe5a-0edb-11e6-9662-3dbcc8025546.png)
