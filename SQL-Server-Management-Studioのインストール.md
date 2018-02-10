@@ -18,9 +18,9 @@
 ![image](https://user-images.githubusercontent.com/12204265/36058528-49edefe8-0e66-11e8-9357-240c2602ab51.png)
   
 1. インストールが完了するまで待ちます。
-![image](https://user-images.githubusercontent.com/17098267/30096371-063cbb04-9313-11e7-8bad-1b091d034a12.png)
+![image](https://user-images.githubusercontent.com/12204265/36058539-71d31ba0-0e66-11e8-95e3-d8d597ef8084.png)
   
-3.「再起動」ボタンをクリックし、再起動を行ってください。
+1. 「再起動」ボタンをクリックし、再起動を行ってください。
 ![image](https://user-images.githubusercontent.com/17098267/30096372-065ba7c6-9313-11e7-89a6-af845ecbd35c.png)
   
-4.再起動が完了したら本手順は完了です。
+1. 再起動が完了したら本手順は完了です。
