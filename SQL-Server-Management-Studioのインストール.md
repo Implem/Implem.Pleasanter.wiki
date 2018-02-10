@@ -5,12 +5,12 @@
 
 <a name="section1"></a>
 ## SQL Server Management Studioのダウンロード
-1.以下のURLにアクセスし、「SQL Server Management Studio 17.2 のダウンロード」をクリックしてください。  
+1. 以下のURLにアクセスし、「SQL Server Management Studio 17.X のダウンロード」をクリックしてください。  
 <https://docs.microsoft.com/ja-jp/sql/ssms/download-sql-server-management-studio-ssms>
-![image](https://user-images.githubusercontent.com/17098267/30096429-54deda08-9313-11e7-8ee1-f293cd43335a.png)
+![image](https://user-images.githubusercontent.com/12204265/36058150-03e446cc-0e5d-11e8-9992-e6490b4e18c0.png)
   
-2.ダウンロードが開始されます。
-![image](https://user-images.githubusercontent.com/17098267/30096433-586f1a48-9313-11e7-9dcd-561e56d5eea9.png)
+1. 「実行」ボタンをクリックします。
+![image](https://user-images.githubusercontent.com/12204265/36058164-21c97c52-0e5d-11e8-9694-70c85d294db8.png)
 
 <a name="section2"></a>
 ## SQL Server Management Studioのインストール
