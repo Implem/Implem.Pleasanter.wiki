@@ -25,4 +25,4 @@
 ![image](https://user-images.githubusercontent.com/12204265/36060369-7aaea684-0e8b-11e8-906a-af403f9ea31b.png)
   
 1. 「完了(F)」ボタンをクリックしてください。  
-![image](https://cloud.githubusercontent.com/assets/17098267/14933961/96f7fe5a-0edb-11e6-9662-3dbcc8025546.png)
+![image](https://user-images.githubusercontent.com/12204265/36060383-d6ae9a0c-0e8b-11e8-9a57-40b9f7c368f5.png)
