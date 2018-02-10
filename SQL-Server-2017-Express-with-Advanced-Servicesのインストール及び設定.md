@@ -18,41 +18,41 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. ファイルのダウンロードが完了したら「実行(R)」ボタンをクリックしてください。 
 ![image](https://user-images.githubusercontent.com/12204265/36057205-df6daeae-0e4e-11e8-854b-6ac3675cfcce.png)
   
-1. 「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。
+1. 「次のプログラムにこのコンピュータへの変更を許可しますか？」と表示されるので「はい(Y)」ボタンをクリックしてください。  
 
-1. 「メディアのダウンロード(D)」をクリックしてください。 
+1. 「メディアのダウンロード(D)」をクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057223-06fc1910-0e4f-11e8-857d-5cdb293aeadb.png)
 
 1. 「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/12204265/36057236-2b8e4668-0e4f-11e8-9881-cced5c74598f.png)
 
-1. ダウンロードが完了するまで待ちます。 
+1. ダウンロードが完了するまで待ちます。  
 ![image](https://user-images.githubusercontent.com/12204265/36057269-6e4a5924-0e4f-11e8-997e-2939b5019e27.png)
 
-1. 「ダウンロードに成功しました。」と表示されたら「フォルダーを開く」ボタンをクリックしてください。
+1. 「ダウンロードに成功しました。」と表示されたら「フォルダーを開く」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057332-184e2ea0-0e50-11e8-9bbb-05e9d68345b6.png)
 
 <a name="section2"></a>
 ## SQL Server 2017 Express with Advanced Servicesのインストール
-1. 「SQLEXPRADV_x64_JPN」をダブルクリックしてください。
+1. 「SQLEXPRADV_x64_JPN」をダブルクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057377-a21aa05a-0e50-11e8-8659-5ad454d87ec3.png)
 
-1. 「展開されたファイルのディレクトリの選択」ダイアログが表示されるので「OK」ボタンをクリックしてください。
+1. 「展開されたファイルのディレクトリの選択」ダイアログが表示されるので「OK」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057404-f0b87692-0e50-11e8-9773-62ef1da51451.png)
 
-1. 展開の準備が完了するまで待ちます。
+1. 展開の準備が完了するまで待ちます。  
 ![image](https://user-images.githubusercontent.com/12204265/36057419-1d914568-0e51-11e8-8cde-133719544cd3.png)
 
-1. 「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加」をクリックしてください。
+1. 「SQL Serverの新規スタンドアロン インストールを実行するか、既存のインストールに機能を追加」をクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057429-65b7dd66-0e51-11e8-8b70-1c43d472e69f.png)
   
 1. 「ライセンス条項に同意します。(A)」にチェックし「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057441-88bcdef6-0e51-11e8-9651-c8923055c6a3.png)
   
-1. 「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。
+1. 「Microsoft Update を使用して更新プログラムを確認する(推奨)(M)」をチェックし「次へ(N)>」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36057451-a0632f56-0e51-11e8-944d-b131078451bd.png)
 
-1. 以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。
+1. 以下の項目以外のチェックを外し「次へ(N)>」ボタンをクリックしてください。  
 * 「インスタンス機能」-「データベース エンジン サービス」
 * 「インスタンス機能」-「データベース エンジン サービス」-「検索のためのフルテキスト抽出とセマンティック抽出」
 
@@ -67,10 +67,10 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 7.「混合モード(M)(SQL Server 認証と Windows 認証)」にチェックし、任意のパスワードを設定してください。設定したパスワードは、「プリザンターのインストール」にて使用するため控えてください。その後、「次へ(N)>」ボタンをクリックしてください。
 ![image](https://user-images.githubusercontent.com/17098267/29604410-64de949e-8822-11e7-8ad9-614e694cfda2.png)
 
-8.インストールが完了するまで待ちます。
+8.インストールが完了するまで待ちます。  
 ![image](https://user-images.githubusercontent.com/17098267/29604434-7c0cc8ca-8822-11e7-83f1-24ed8670b952.png)
 
-9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。
+9.正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/17098267/29604435-7c1b0f66-8822-11e7-8438-9efc0b980ed6.png)
 
 10.コンピュータを再起動してください。
