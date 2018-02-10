@@ -4,7 +4,7 @@
 
 <a name="section1"></a>
 ## Web Deploy v3.6のダウンロード
-1. 以下のURLにアクセスすると自動的にダウンロードされます。  
+1. 以下のURLにアクセスし「保存」ボタンをクリックしてください。  
 <https://www.microsoft.com/ja-jp/download/confirmation.aspx?id=43717>
 ![image](https://user-images.githubusercontent.com/12204265/36060324-b2b924c4-0e8a-11e8-85d0-e0232220ddc6.png)
 
