@@ -24,7 +24,7 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 ![image](https://user-images.githubusercontent.com/12204265/36057223-06fc1910-0e4f-11e8-857d-5cdb293aeadb.png)
 
 5.「Express Advanced」にチェックを付け、「ダウンロード(D)」ボタンをクリックしてください。
-![image](https://user-images.githubusercontent.com/17098267/29605120-b4aaa8f8-8824-11e7-9b4c-a1099a30be33.png)
+![image](https://user-images.githubusercontent.com/12204265/36057236-2b8e4668-0e4f-11e8-9881-cced5c74598f.png)
 
 6.ダウンロードが完了するまで待ちます。 
 ![image](https://user-images.githubusercontent.com/17098267/29604014-1aa67938-8821-11e7-973e-2fa52cfa9f94.png)
