@@ -73,18 +73,16 @@ SQL Server 2017 Express with Advanced Servicesはデータベースの最大容�
 1. 正常にインストールされていることを確認し「閉じる」ボタンをクリックしてください。  
 ![image](https://user-images.githubusercontent.com/12204265/36058032-219087d2-0e5b-11e8-8f04-cb0abf60543e.png)
 
-1. コンピュータを再起動してください。
-
 <a name="section3"></a>
 ## SQL Server 2017 Express with Advanced Servicesの設定
 
 ### TCP/IPの有効化<a name="section3.1">
-1.スタートボタンをクリック、「Microsoft SQL Server 2017」-「SQL Server 2017 構成マネージャー」を起動してください。
+1. スタートボタンをクリック、「Microsoft SQL Server 2017」-「SQL Server 2017 構成マネージャー」を起動してください。
 
-2.左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択してください。その後、右ペインにて「TCP/IP」を右クリックし「有効化(E)」をクリックしてください。
+1. 左ペインにて「SQL Server ネットワークの構成」-「MSSQLSERVERのプロトコル」を選択してください。その後、右ペインにて「TCP/IP」を右クリックし「有効化(E)」をクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175393/71bd102c-3626-11e6-94d0-9df1953ffaca.png)
     
-3.左ペインにて「SQL Serverのサービス」を選択してください。そして、右ペインにて「SQL Server(MSSQLSERVER)」を選択し「再起動(T)」をクリックしてください。
+1. 左ペインにて「SQL Serverのサービス」を選択してください。そして、右ペインにて「SQL Server(MSSQLSERVER)」を選択し「再起動(T)」をクリックしてください。
 ![image](https://cloud.githubusercontent.com/assets/12204265/16175399/ae781322-3626-11e6-90e5-d59a2d1499d1.png)
 
-4.再起動が完了したら本手順は完了です。
+1. 再起動が完了したら本手順は完了です。
