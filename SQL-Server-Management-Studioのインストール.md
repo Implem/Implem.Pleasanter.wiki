@@ -20,7 +20,7 @@
 1. インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/12204265/36058539-71d31ba0-0e66-11e8-95e3-d8d597ef8084.png)
   
-1. 「再起動」ボタンをクリックし、再起動を行ってください。
-![image](https://user-images.githubusercontent.com/17098267/30096372-065ba7c6-9313-11e7-89a6-af845ecbd35c.png)
+1. 「閉じる」ボタンをクリックしてください。
+![image](https://user-images.githubusercontent.com/12204265/36059020-52726da4-0e72-11e8-9c97-ffd3d4ca044f.png)
   
-1. 再起動が完了したら本手順は完了です。
+1. 以上で本手順は完了です。
