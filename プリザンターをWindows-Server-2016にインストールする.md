@@ -7,7 +7,7 @@ Windows Server 2016にインストールするには下記の手順を実施し�
 - [Windowsの機能の有効化（Windows Server 2016）](../wiki/Windowsの機能の有効化（Windows-Server-2016）)
 - [SQL Server 2017 Express with Advanced Servicesのインストールおよび設定](../wiki/SQL-Server-2017-Express-with-Advanced-Servicesのインストール及び設定)
 - [SQL Server Management Studioのインストール](../wiki/SQL-Server-Management-Studioのインストール)
-- [Web Deploy v3.5のインストール](../wiki/Web-Deploy-v3.5のインストール)
+- [Web Deploy v3.6のインストール](../wiki/Web-Deploy-v3.5のインストール)
 
 ## プリザンターのインストールおよび設定
 - [プリザンターのインストール](../wiki/プリザンターのインストール)
