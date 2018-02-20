@@ -19,12 +19,12 @@
 ![image](https://user-images.githubusercontent.com/17098267/29482119-0649ae14-84c6-11e7-890c-f7e79edb611c.png)
   
 4.以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-* Microsoft .NET Framework 3.5.1
-* インターネットインフォメーションサービス
-* ASP.NET
+* Microsoft .NET Framework 3.5.1（下記画像のように設定）
+* インターネットインフォメーションサービス（チェックした後に+マークで内容を展開）
+* World Wide Webサービス - アプリケーション開発機能 - ASP.NET（下記画像のように、4つのチェックが自動的に入ります）
 
-![image](https://user-images.githubusercontent.com/17098267/29481417-1b041420-84bc-11e7-8e3e-fc70bb58b51f.png)  
-![image](https://user-images.githubusercontent.com/17098267/29481416-1aec8576-84bc-11e7-8f43-bd12763609f2.png)
+![image](https://user-images.githubusercontent.com/12204265/36409325-398efe18-164e-11e8-8c10-5530e0762835.png)
+![image](https://user-images.githubusercontent.com/12204265/36409422-cde41b70-164e-11e8-927b-d8be6be329a6.png)
 
 5.インストールが完了するまで待ちます。
 ![image](https://user-images.githubusercontent.com/17098267/29481474-8cb21c70-84bc-11e7-8a09-11a2b39c9336.png)
