@@ -19,12 +19,12 @@
 ![image](https://user-images.githubusercontent.com/17098267/29482119-0649ae14-84c6-11e7-890c-f7e79edb611c.png)
   
 1. 以下の項目にチェックを付けてください。  
-* Microsoft .NET Framework 3.5.1（下記画像のように設定）
+Microsoft .NET Framework 3.5.1（下記画像のように設定）  
 ![image](https://user-images.githubusercontent.com/12204265/36409325-398efe18-164e-11e8-8c10-5530e0762835.png)
 
 1. 以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-* インターネットインフォメーションサービス（チェックした後に+マークで内容を展開）
-* World Wide Webサービス - アプリケーション開発機能 - ASP.NET（下記画像のように、4つのチェックが自動的に入ります）
+インターネットインフォメーションサービス（チェックした後に+マークで内容を展開）  
+World Wide Webサービス - アプリケーション開発機能 - ASP.NET（下記画像のように、4つのチェックが自動的に入ります）  
 
 ![image](https://user-images.githubusercontent.com/12204265/36409422-cde41b70-164e-11e8-927b-d8be6be329a6.png)
 
