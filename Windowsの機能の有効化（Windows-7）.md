@@ -23,15 +23,15 @@ Microsoft .NET Framework 3.5.1（下記画像のように設定）
 ![image](https://user-images.githubusercontent.com/12204265/36409325-398efe18-164e-11e8-8c10-5530e0762835.png)
 
 1. 以下の項目にチェックを付けてください。  
-インターネットインフォメーションサービス（下記画像のように設定）  
+インターネット インフォメーション サービス（下記画像のように設定）  
 ![image](https://user-images.githubusercontent.com/12204265/36412212-980931d0-165c-11e8-9c09-91e08b5a79c5.png)
 
 1. 以下の項目にチェックを付けてください。  
-インターネットインフォメーションサービス - World Wide Webサービス - HTTP共通機能 - 静的コンテンツ（下記画像のように設定）  
+インターネット インフォメーション サービス - World Wide Webサービス - HTTP共通機能 - 静的コンテンツ（下記画像のように設定）  
 ![image](https://user-images.githubusercontent.com/12204265/36412289-e52d07de-165c-11e8-84bd-6749b6d3af55.png)
 
 1. 以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-インターネットインフォメーションサービス - World Wide Webサービス - アプリケーション開発機能 - ASP.NET（下記画像のように、4つのチェックが自動的に入ります）  
+インターネット インフォメーション サービス - World Wide Webサービス - アプリケーション開発機能 - ASP.NET（下記画像のように、4つのチェックが自動的に入ります）  
 ![image](https://user-images.githubusercontent.com/12204265/36409422-cde41b70-164e-11e8-927b-d8be6be329a6.png)
 
 1. インストールが完了するまで待ちます。  
