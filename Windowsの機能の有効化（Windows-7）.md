@@ -35,7 +35,7 @@ Microsoft .NET Framework 3.5.1（下記画像のように設定）
 ![image](https://user-images.githubusercontent.com/12204265/36409422-cde41b70-164e-11e8-927b-d8be6be329a6.png)
 
 1. インストールが完了するまで待ちます。  
-![image](https://user-images.githubusercontent.com/17098267/29481474-8cb21c70-84bc-11e7-8a09-11a2b39c9336.png)
+![image](https://user-images.githubusercontent.com/12204265/36412419-79f8ef86-165d-11e8-870d-78d0edb07139.png)
 
 1. インストールが完了したら本手順は完了です。  
 
