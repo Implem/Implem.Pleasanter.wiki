@@ -5,11 +5,18 @@ APIを使用して既存の複数のレコードを取得する事ができま�
 http://servername/pleasanter/api_items/{SiteId}/get
 
 ## リクエスト
-HTTP POSTで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。ページサイズを超えるレコードがある場合には、Offsetをインクリメントして複数回に分けて取得してください。
+HTTP POSTで下記の形式のjsonデータを送信してください。文字コードはUTF-8を使用して下さい。ページサイズを超えるレコードがある場合には、Offsetをインクリメントして複数回に分けて取得してください。条件はViewに指定してください。Viewは省略可能です。View部分のデータのレイアウトは[こちら](../blob/master/Implem.Pleasanter/Libraries/Settings/View.cs)を参照してください。
 
     {
         "ApiKey": "XXXXXXXXXX...",
-        "Offset": 0
+        "Offset": 0,
+        "View": {
+            "NearCompletionTime": true,
+            "ColumnFilterHash": {
+                "ClassA": "[\"設計\",\"構築\"]",
+                "DateA": "[\"2018/02/01 0:00:00,2018/2/28 23:59:59.997\"]"
+            }
+        }
     }
 
 ## レスポンス
