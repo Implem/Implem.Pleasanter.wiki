@@ -10,11 +10,7 @@
 1. 「Windowsの機能の有効化または無効化」をクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/17098267/14933771/ac41fc9a-0ed4-11e6-872a-e023bf7e1c66.png)
   
-1. 以下の項目にチェックを付け、「OK」ボタンをクリックしてください。  
-* インターネットインフォメーションサービス
-* 静的なコンテンツ
-* ASP.NET 4.6
-  
+1. 「インターネットインフォメーションサービス」「静的なコンテンツ」「ASP.NET 4.6」にチェックを付け、下図のようになっている事を確認し「OK」ボタンをクリックしてください。    
 ![image](https://user-images.githubusercontent.com/17098267/33359985-eee525c4-d514-11e7-8c74-f72690d68c97.png)
   
 1. 「Windows Update からファイルをダウンロードする」をクリックしてください。
