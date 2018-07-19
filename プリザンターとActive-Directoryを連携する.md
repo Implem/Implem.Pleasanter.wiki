@@ -15,6 +15,7 @@
 |:--|:--|:--|
 |Provider|"LDAP"|LDAPによる外部認証を使用。**（必須）**|
 |PasswordExpirationPeriod|0|LDAP認証の場合、本パラメータは無効のため0を指定。|
+|RejectUnregisteredUser|例）true|Pleasanterに未同期のユーザについて、認証を除外するためのフラグ。|
 |LdapParameters|JSON配列|以降のパラメータを配列として格納。複数のドメインを指定する事が可能。
 |LdapSearchRoot|例）<br>"LDAP://dc.example.local/<br>dc=example,dc=local"|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。**（必須）**|
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。**（必須）**|
@@ -32,8 +33,14 @@
 |LdapLastNamePattern|例）null|ラストネームの文字の一部を取得する正規表現。※1|
 |LdapMailAddress|例）"mail"|ユーザのメールアドレスに使用する属性の名称。|
 |LdapMailAddressPattern|例）null|ユーザのメールアドレスの文字の一部を取得する正規表現。※1|
+|LdapExtendedAttributes|JSON配列|以下の３パラメータを１レコードとした配列として格納。複数の項目を指定することが可能。|
+|Name|例）"DisplayName"|追加取得する属性の名称。|
+|Pattern|例）null|追加取得する文字の一部を取得する正規表現。※1|
+|ColumnName|例）"ClassA"|追加取得する値を格納するPleasanterの項目名。|
 |LdapSyncPatterns|例）<br>"(&(ObjectCategory=User)<br>(ObjectClass=Person))"|ユーザを検索するための検索パターン。※2|
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
+|AutoDisable|例）true|LDAPで認証対象外となったアカウントについて、Pleasanterのユーザ情報に無効化を反映するためのフラグ。|
+|AutoEnable|例）true|LDAPで認証対象となったアカウントについて、Pleasanterのユーザ情報に有効化を反映するためのフラグ。|
 |LdapSyncUser|例）"DomainUserName"|LDAPに接続する際に使用するユーザ名。ドメイン名は不要です。|
 |LdapSyncPassword|例）"********"|LDAPに接続する際に使用するユーザのパスワード。|
 
