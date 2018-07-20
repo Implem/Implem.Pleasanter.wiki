@@ -24,5 +24,5 @@ https://github.com/Implem/Implem.Pleasanter/blob/master/Implem.Pleasanter/Tools/
 |ユーザがログオンしているかどうかにかかわらず実行する|有効|ログオフした状態でも動作します。|
 |トリガー|任意の周期|定期的にスクリプトを起動します。|
 |実行プログラム|%SystemRoot%\System32\  WindowsPowerShell\v1.0\  powershell.exe|PowerShellを実行します。|
-|引数の追加|-ExecutionPolicy Bypass<br>-Command ".\SyncByLdap.ps1"|PowerShellから呼び出すスクリプトです。|
+|引数の追加|-ExecutionPolicy Bypass -Command ".\SyncByLdap.ps1"|PowerShellから呼び出すスクリプトです。|
 |開始|D:\Tools|SyncByLdap.ps1を配置したディレクトリです。|
