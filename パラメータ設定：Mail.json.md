@@ -2,6 +2,9 @@
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
-|Provider|null|nullの場合、Pleasanter独自の検索エンジンを使用します。"FullText"に設定した場合、SQL Serverのフルテキスト検索機能を使用します。"FullText"に設定する場合には次の手順を実施してください。[プリザンターのフルテキスト検索機能を有効化する](../wiki/プリザンターのフルテキスト検索機能を有効化する)|
-|SearchDocuments|false|Providerが"FullText"の場合に本パラメータをtrueに設定すると、添付ファイル内部の検索が行えます。trueに設定する場合には次の手順を実施してください。[プリザンターのフルテキスト検索機能を有効化する](../wiki/プリザンターのフルテキスト検索機能を有効化する)|
-|CreateIndexes|true|trueに設定した場合、レコード更新時に検索インデックスの作成を行います。本パラメータはtrue以外に設定しないでください。|
+|SmtpHost|例）"smtp.example.com"|SMTPサーバのアドレスを指定。|
+|SmtpPort|例）25|SMTPサーバのポートを指定。|
+|SmtpUserName|例）"UserName"|SMTP-AUTHのユーザ名を指定。ユーザ認証を行わない場合にはnullを指定。|
+|SmtpPassword|例）"Password"|SMTP-AUTHのパスワードを指定。ユーザ認証を行わない場合にはnullを指定。|
+|SupportFrom|例）"support@example.com"|サポート用メールアドレスを指定。|
+|InternalDomains|例）".example1.com,.example2.com"|メールの送信先ドメインを制限する場合には、ホワイトリストをカンマ区切りで指定。|
