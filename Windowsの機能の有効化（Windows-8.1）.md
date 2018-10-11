@@ -18,7 +18,8 @@
 ![image](https://user-images.githubusercontent.com/17098267/29994700-c2bb311c-9010-11e7-9647-13449c485205.png)
 ![image](https://user-images.githubusercontent.com/17098267/29994702-c2bf4086-9010-11e7-98c0-7ed7c8ef1acd.png)
   
-5.「Windows Update からファイルをダウンロードする」をクリックしてください。
+5.「Windows Update からファイルをダウンロードする」をクリックしてください。  
+(選択した機能が既にインストールされている場合、この画面は表示されません。次の手順へ進んで下さい。） 
 ![image](https://user-images.githubusercontent.com/17098267/29994706-de49554e-9010-11e7-9868-dede7f223781.png)
   
 6.「閉じる」ボタンをクリックしてください。
