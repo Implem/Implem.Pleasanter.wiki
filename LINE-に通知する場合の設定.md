@@ -59,7 +59,7 @@ LINE通知機能を利用するには、通知を受けるユーザーのユー�
 （「Add LIFF」内の「URL」欄にURLが貼り付けられます。）
 
 ４．「Add LIFF」内の「Add」ボタンをクリックします。  
-（「LIFF List」内に作成したLIFFアプリのURLが追加されます。）
+（「LIFF List」内に、作成したLIFFアプリの概要が追加されます）
 
 ![registerliffappscopy](https://user-images.githubusercontent.com/1255359/47482855-b0ddd700-d872-11e8-861a-f74c76cc0ea1.png)
 
