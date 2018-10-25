@@ -48,22 +48,22 @@ LINE通知機能を利用するには、通知を受けるユーザーのユー�
 > LIFFアプリについては以下のリンクをご参照ください。
 > - https://developers.line.me/ja/docs/liff/overview/
 
-１．以下のページにアクセスし、チャネル基本設定で確認した「アクセストークン(ロングターム)」を「Channel Access Token」欄に入力し、右側の「Verify」ボタンをクリックします。  
-（問題が無ければ、「Verify」ボタンの左側にチェックマークが表示されます。）
-
+１．以下のリンクにアクセスします。
 - https://pierre3.github.io/add-liff-web/
+
+２．チャネル基本設定で確認した「アクセストークン(ロングターム)」を「Channel Access Token」欄に入力し、右側の「Verify」ボタンをクリックします。（問題が無ければ、「Verify」ボタンの左側にチェックマークが表示されます。）
 
 ![registerliffapps](https://user-images.githubusercontent.com/1255359/47482044-68251e80-d870-11e8-9464-a02c8414f75c.png)
 
-２．「Hosted LIFF Pages」内、「My LINE Profile」のリンクの右側の「Set to "Add LIFF"」ボタンをクリックします。  
+３．「Hosted LIFF Pages」内、「My LINE Profile」のリンクの右側の「Set to "Add LIFF"」ボタンをクリックします。  
 （「Add LIFF」内の「URL」欄にURLが貼り付けられます。）
 
-３．「Add LIFF」内の「Add」ボタンをクリックします。  
+４．「Add LIFF」内の「Add」ボタンをクリックします。  
 （「LIFF List」内に作成したLIFFアプリのURLが追加されます。）
 
 ![registerliffappscopy](https://user-images.githubusercontent.com/1255359/47482855-b0ddd700-d872-11e8-861a-f74c76cc0ea1.png)
 
-４．「LIFF List」に追加されたLIFFアプリの「Copy LIFF URL」をクリックします。  
+５．「LIFF List」に追加されたLIFFアプリの「Copy LIFF URL」をクリックします。  
 （LIFFアプリのURLがクリップボードにコピーされます。）
 
 #### Botアカウントの自動応答でLIFFアプリのURLを通知する
