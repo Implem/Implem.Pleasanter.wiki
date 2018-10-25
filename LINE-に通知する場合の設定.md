@@ -3,7 +3,7 @@
 
 ## 通知機能の設定
 ### LINE 通知用のチャネル(BOTアカウント)の作成
-以下のリンクを参考に通知に使用するLINE Messaging APIのチャネル(BOTアカウント)を作成します。
+１．以下のリンクを参考に通知に使用するLINE Messaging APIのチャネル(BOTアカウント)を作成します。
 
 https://developers.line.me/ja/docs/messaging-api/getting-started/
 
@@ -14,12 +14,12 @@ https://developers.line.me/ja/docs/messaging-api/getting-started/
 > チャネル作成時には「Developer Traial」および「フリー」のみ選択可能です。「プロ(AIP)」プランを利用する場合は、一旦「フリー」プランで登録後アップグレードする必要があります。
 >
 
-LINE Developers コンソールで、作成したチャネルの基本設定画面を開きます。
+２．LINE Developers コンソールで、作成したチャネルの基本設定画面を開きます。
 
 https://developers.line.me/console/
 
 
-以下の内容を確認・設定します
+３．以下の内容を確認・設定します
 
 |項目|設定値|備考|
 |----|:---:|-----|
