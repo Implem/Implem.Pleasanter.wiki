@@ -41,7 +41,7 @@ https://developers.line.me/console/
 
 ### ユーザーID、グループIDを取得するための設定
 LINE通知機能を利用するには、通知を受けるユーザーのユーザーID（作成したBOTアカウント内で有効なID）が必要になります。  
-そのユーザーIDを取得するための設定を以下の手順で行います。
+ユーザーIDを取得するための設定を以下の手順で行います。
 
 #### Botアカウントに、ユーザーID確認用のLIFFアプリを登録する
 
@@ -66,11 +66,11 @@ LINE通知機能を利用するには、通知を受けるユーザーのユー�
 ５．「LIFF List」に追加されたLIFFアプリの「Copy LIFF URL」をクリックします。  
 （LIFFアプリのURLがクリップボードにコピーされます。）
 
-#### Botアカウントの自動応答でLIFFアプリのURLを通知する
+#### BotアカウントからLIFFアプリのURLを通知するための設定を行う
 
-１．LINE Developersコンソールのチャネルの基本設定画面に戻り、「自動応答メッセージ」欄の「設定はこちら」のリンクをクリックします。
+１．[LINE Developersコンソール](https://developers.line.me/console/)のチャネルの基本設定画面に戻り、「自動応答メッセージ」欄の「設定はこちら」のリンクをクリックします。
 
-https://developers.line.me/console/
+
 
 ![autoreply](https://user-images.githubusercontent.com/1255359/47483300-e3d49a80-d873-11e8-8ca3-20fc39fad051.png)
 
@@ -86,77 +86,66 @@ https://developers.line.me/console/
 
 ![greet](https://user-images.githubusercontent.com/1255359/47484988-1aacaf80-d878-11e8-81c3-a11b715f3549.png)
 
-### プリザンター(サーバー)の設定
-設定ファイルにLINEの「アクセストークン」を設定します。
+### プリザンターでLINE通知の設定を行う
 
-"Notification.json" を開きます。
+プリザンターでの通知設定に必要となる以下のものを準備しておきます。
 
-|環境|格納場所|
-|---|---|
-|Windows|%SystemRoot%\inetpub\wwwroot\pleasanter\App_Data\Parameters|
-|Microsoft Azure|.\Implem.Pleasanter\App_Data\Parameters|
+- Botアカウントを友達登録するためのQRコード  
+  [LINE Developersコンソール](https://developers.line.me/console/)のチャネル基本設定画面に表示されているQRコードを使用します。  
+  （QRコードの画像をPCに保存（ブラウザでQRコードを右クリック⇒保存）し、メールに添付する等の方法で通知を受け取るユーザーに配布しておきます。）
+- Botアカウントのアクセストークン  
+  [LINE Developersコンソール](https://developers.line.me/console/)のチャネル基本設定画面の「アクセストークン（ロングターム）」を控えておきます。
+- 通知先のユーザーのユーザーID、または通知先グループのグループID
+　Botアカウントを友達登録したユーザーから「ユーザーID」もしくは「グループID」を取得しておきます。  
+  ※ これらを確認する手順は、後述する「通知を受け取るユーザーが行う手順」に記載しています。
 
-"LineChannelAccessToken" にチャネルの基本設定で確認した「アクセストークン(ロングターム)」の値を設定して保存します。
+#### サイト設定にLINE通知を設定する
 
-```json
-{
-  "Mail": true,
-  "Slack": true,
-  "ChatWork": true,
-  "LineBot": true,
-  "LineChannelAccessToken": "dkd29dxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
-}
-```
-
-以上でLINE通知機能導入時の手順は終了です。
-
----
-
-## 通知機能の使用手順
-通知を受け取るユーザーが行う操作について説明します。
-
-1．BOTアカウントを友達登録する  
-
-チャネル基本設定画面に表示されるQRコードをLINEアプリで読み取り、友達登録します。  
-BOTアカウントを友達登録すると、次のような挨拶メッセージが送られてきます。
-
-![img_1613](https://user-images.githubusercontent.com/1255359/47487086-bfc98700-d87c-11e8-8a1f-f7172cae5d35.JPG)
-
-2．ユーザーIDを確認する
-挨拶メッセージ内のリンクをタップし、表示される画面でユーザーIDを確認します。
-（初回表示時のみLINEの「認証」画面が表示されます。注意事項を確認し問題なければ「同意」をタップして先へ進んでください。）
-
-![img_1615](https://user-images.githubusercontent.com/1255359/47487632-c0aee880-d87d-11e8-9a6a-7c4d7d595e64.JPG)
-
-3．プリザンターの通知機能に登録する
+##### 個々のユーザーに対して通知を行う場合
 
 - メニュー[管理]-[テーブルの管理]を選択し、「通知」タブ内の「新規作成」ボタンをクリックします。  
 - 「通知種別」で"LINE"を選択します。
 - 「アドレス」欄に確認したユーザーIDを入力します。ユーザーIDはカンマ区切りで複数設定可能です。
+- 「トークン」欄に、Botアカウントのアクセストークンを入力します。
 
-![userid](https://user-images.githubusercontent.com/1255359/47491120-2357b280-d885-11e8-8b93-e903ecec1cd0.png)
+![userid](https://user-images.githubusercontent.com/1255359/47544097-57cc7c80-d920-11e8-94a0-72e722064797.png)
 
-### LINEグループに通知を送信したい場合
-
-１．LINEアプリでグループを作成します。  
-２．作成したグループのメンバーに、プリザンター通知用のBOTアカウントを追加します。    
-３．Botアカウントとのトーク画面に移動し、Botアカウントから送付されたID確認用のメッセージを長押しし、表示される「コピー」メニューをタップします。  
-４．作成したグループのトーク画面を開き、メッセージ入力欄にコピーしたメッセージを張り付け、送信します。  
-
-![img_1616](https://user-images.githubusercontent.com/1255359/47489940-ac211f00-d882-11e8-9194-88da76bb3bd3.JPG)
-
-５．グループのトーク画面にコピーしたメッセージが表示されますので、このメッセージ内のリンクをクリックします。  
-６．表示される画面でグループIDを確認します。  
-
-
-![img_1617](https://user-images.githubusercontent.com/1255359/47490544-e939e100-d883-11e8-8350-46dadcb39564.JPG)
-
-
-７．プリザンターの通知機能に登録する  
+##### LINEグループに対して通知を行う場合
 
 - メニュー[管理]-[テーブルの管理]を選択し、「通知」タブ内の「新規作成」ボタンをクリックします。  
 - 「通知種別」で"LINE"を選択します。
 - 「グループIDを使用する」チェックボックスにチェックを付けます。
 - 「アドレス」欄に確認したグループIDを入力します。グループIDは1つのみ設定可能です。カンマ区切りで複数設定することはできません。
+- 「トークン」欄に、Botアカウントのアクセストークンを入力します。
 
-![groupid](https://user-images.githubusercontent.com/1255359/47491197-4eda9d00-d885-11e8-9028-9f7fc5c0f353.png)
+![groupid](https://user-images.githubusercontent.com/1255359/47544105-64e96b80-d920-11e8-8f16-b43930b195b4.png)
+
+---
+
+## 通知を受け取るユーザーが行う手順
+以下では、通知を受け取るユーザーがLINEアプリ上で行う操作について説明します。
+
+1．BOTアカウントを友達登録する  
+
+- BOTアカウント友達登録用のQRコードをLINEアプリで読み取り、友達登録します。  
+- 友達登録すると、次のような挨拶メッセージが送られてきます。
+
+![img_1613](https://user-images.githubusercontent.com/1255359/47487086-bfc98700-d87c-11e8-8a1f-f7172cae5d35.JPG)
+
+2．ユーザーIDを確認する  
+
+挨拶メッセージ内のリンクをタップし、表示される画面でユーザーIDを確認します。  
+（初回表示時のみLINEの「認証」画面が表示されます。注意事項を確認し問題なければ「同意」をタップして先へ進んでください。）
+
+![img_1615](https://user-images.githubusercontent.com/1255359/47487632-c0aee880-d87d-11e8-9a6a-7c4d7d595e64.JPG)
+
+
+### LINEグループで通知を受け取りたい場合
+
+１．LINEアプリでグループを作成します。  
+２．作成したグループのメンバーに、プリザンター通知用のBOTアカウントを追加します。    
+３．作成したグループのトーク画面で任意のメッセージを入力して送信します。  
+４．BOTアカウントから返信される自動応答メッセージ内のリンクをクリックします。  
+５．表示される画面でグループIDを確認します。  
+
+![img_1617](https://user-images.githubusercontent.com/1255359/47490544-e939e100-d883-11e8-8350-46dadcb39564.JPG)
