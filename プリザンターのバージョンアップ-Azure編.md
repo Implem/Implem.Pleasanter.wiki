@@ -22,7 +22,12 @@ https://github.com/Implem/Implem.Pleasanter
 4.「セキュリティの警告」ダイアログが表示されるので「ソリューション内のすべてのプロジェクトに対して確認メッセージを表示する(A)」のチェックを外し、「OK」ボタンをクリックしてください。  
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097567/0b21d506-155a-11e6-839a-5502151821ba.png)
 
-5.Visual Studioが起動したら「ソリューションエクスプローラー」を開き「Implem.Pleasanter\App_Data\Parameters\Rds.json」を開きます。jsonファイルが開いたら下記のパラメータを設定し保存してください。  
+5.Visual Studioが起動したら「ソリューションエクスプローラー」を開きます。
+以下のJsonファイルを開き、パラメータを下記の通りに設定し、保存します。
+- 「Implem.Pleasanter\App_Data\Parameters\Rds.json」
+- 「Implem.Pleasanter\App_Data\Parameters\Service.json」
+
+【Rds.json】
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
@@ -33,6 +38,12 @@ https://github.com/Implem/Implem.Pleasanter
 |UserConnectionString|********|Microsoft Azure SQL Databaseの接続文字列。|
 
 ![image](https://cloud.githubusercontent.com/assets/12204265/15097640/83570bc0-155c-11e6-9562-5a3e4feb9d9a.png)
+
+【Service.json】
+
+|パラメータ名|値|説明|
+|:--|:--|:--|
+|Name|(データベース名)|Azureで作成したデータベース名を設定|
 
 6.その他の設定を行う場合には下記の手順を実施してください。
 - [LDAP認証の設定](../wiki/LDAP認証の設定)
