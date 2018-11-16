@@ -13,9 +13,9 @@
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
-|Provider|"LDAP"|LDAPによる外部認証を使用。**（必須）**|
+|Provider|"LDAP" または "LDAP+Local" |LDAPによる外部認証を使用。"LDAP+Local"を指定した場合、LDAP認証でログインに失敗した場合、プリザンターのローカルユーザーでのログインを試行します。 **（必須）**|
 |PasswordExpirationPeriod|0|LDAP認証の場合、本パラメータは無効のため0を指定。|
-|RejectUnregisteredUser|例）true|Pleasanterに未同期のユーザについて、認証を除外するためのフラグ。|
+|RejectUnregisteredUser|例）true|Pleasanterに未同期のユーザについて、認証を除外するためのフラグ。trueを指定した場合、プリザンター側に同期されていないユーザではログインできないよう制御します。|
 |LdapParameters|JSON配列|以降のパラメータを配列として格納。複数のドメインを指定する事が可能。
 |LdapSearchRoot|例）<br>"LDAP://dc.example.local/<br>dc=example,dc=local"|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。**（必須）**|
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。**（必須）**|
