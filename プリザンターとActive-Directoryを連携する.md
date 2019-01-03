@@ -11,7 +11,7 @@
 
 2.下記のパラメータの説明を参考にjsonファイルを編集し保存してください。
 
-[Authentication.json](../wiki/パラメータ設定：Authentication.json)
+[パラメータ設定：Authentication.json](../wiki/パラメータ設定：Authentication.json)
 
 3.Webサーバのの再起動またはアプリケーションを再起動してください。
 
