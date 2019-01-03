@@ -2,8 +2,8 @@
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
-|Provider|null または "LDAP" または "LDAP+Local" |nullを指定した場合はローカルユーザによる認証、"LDAP"を指定した場合はAD等の外部のLDAP認証、"LDAP+Local"を指定した場合、LDAP認証でログインに失敗した場合、ローカルユーザーでのログインを試行します。 **（必須）**|
-|RejectUnregisteredUser|例）true|Pleasanterに未同期のユーザについて、認証を除外するためのフラグ。trueを指定した場合、プリザンター側に同期されていないユーザではログインできないよう制御します。|
+|Provider|null または "LDAP" または "LDAP+Local" |nullを指定した場合はローカルユーザによる認証、"LDAP"を指定した場合はAD等の外部のLDAP認証、"LDAP+Local"を指定した場合、LDAP認証でログインに失敗した場合、ローカルユーザーでのログインを試行。 **（必須）**|
+|RejectUnregisteredUser|例）true|trueを指定した場合、プリザンターに登録されていないユーザによるログインを拒否。falseを指定した場合且つLDAP認証を行っている場合には、認証されたユーザを自動的にプリザンターに登録。|
 |LdapParameters|JSON配列|LDAP認証に必要な詳細設定。JSON配列として複数のLDAPサーバを指定可能。ローカル認証の場合は設定不要。|
 |LdapSearchRoot|例）<br>"LDAP://dc.example.local/<br>dc=example,dc=local"|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。**（LDAP認証の場合は必須）**|
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。**（LDAP認証の場合は必須）**|
