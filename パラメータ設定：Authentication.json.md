@@ -29,8 +29,8 @@
 |LdapExcludeAccountDisabled|例）true|無効化されたユーザを取り込まないためのフラグ。|
 |AutoDisable|例）true|LDAPで認証対象外となったアカウントについて、Pleasanterのユーザ情報に無効化を反映するためのフラグ。|
 |AutoEnable|例）true|LDAPで認証対象となったアカウントについて、Pleasanterのユーザ情報に有効化を反映するためのフラグ。|
-|LdapSyncUser|例）"DomainUserName"|LDAPに接続する際に使用するユーザ名。ドメイン名は不要です。|
-|LdapSyncPassword|例）"********"|LDAPに接続する際に使用するユーザのパスワード。|
+|LdapSyncUser|例）"DomainUserName"|LDAPとユーザ同期を行う際に使用するユーザ名。ドメイン名の指定は不要。|
+|LdapSyncPassword|例）"********"|LDAPとユーザ同期を行う際に使用するユーザのパスワード。|
 
 ※1 正規表現に一致する最初の文字列が使用されます。nullの場合は文字列全体が使用されます。  
 ※2 検索パターンは下記のリファレンスに従って記述してください。  
