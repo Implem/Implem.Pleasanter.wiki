@@ -4,7 +4,7 @@
 |:--|:--|:--|
 |Provider|null または "LDAP" または "LDAP+Local" |nullを指定した場合はローカルユーザによる認証、"LDAP"を指定した場合はAD等の外部のLDAP認証、"LDAP+Local"を指定した場合、LDAP認証でログインに失敗した場合、ローカルユーザーでのログインを試行します。 **（必須）**|
 |RejectUnregisteredUser|例）true|Pleasanterに未同期のユーザについて、認証を除外するためのフラグ。trueを指定した場合、プリザンター側に同期されていないユーザではログインできないよう制御します。|
-|LdapParameters|JSON配列|LDAP認証に必要な詳細設定。JSON配列として複数のドメインを指定する事が可能。
+|LdapParameters|JSON配列|LDAP認証に必要な詳細設定。JSON配列として複数のLDAPサーバを指定する事が可能。
 |LdapSearchRoot|例）<br>"LDAP://dc.example.local/<br>dc=example,dc=local"|LDAPの検索開始位置を指定。**LDAPは大文字**で記載。**（必須）**|
 |LdapSearchProperty|例）"sAMAccountName"|ログイン名に使用する属性の名称。**（必須）**|
 |NetBiosDomainName|例）"EXAMPLE"|ドメインのNetBios名。Windows認証によるシングルサインオンを行う場合には必須。|
