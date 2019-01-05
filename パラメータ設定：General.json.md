@@ -10,7 +10,7 @@
 |HtmlLogoText|例）"Pleasanter"|ロゴに隣接して表示する文字列を指定。|
 |HtmlCopyright|"Copyright &copy; Implem Inc. 2014 - {0}"|コピーライト表記を指定。本パラメータは変更禁止。|
 |HtmlCopyrightUrl|"https://implem.co.jp"|コピーライトをクリックした際の移動先のURLを指定。本パラメータは変更禁止。|
-|HtmlUsageGuideUrl|例）"https://github.com/Implem/Implem.Pleasanter/wiki/"|利用ガイドメニューをクリックした際の移動先のURLを指定。|
+|HtmlUsageGuideUrl|例）"https://github.com/"|利用ガイドメニューをクリックした際の移動先のURLを指定。|
 |HtmlBlogUrl|例）"https://blog.implem.co.jp/"|ブログメニューをクリックした際の移動先のURLを指定。|
 |HtmlSupportUrl|例）"https://implem.co.jp/service/"|サポートメニューをクリックした際の移動先のURLを指定。|
 |HtmlContactUrl|例）"https://implem.co.jp/contact/"|お問合せメニューをクリックした際の移動先のURLを指定。|
