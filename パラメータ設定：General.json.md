@@ -15,3 +15,4 @@
 |HtmlSupportUrl|例）"https://implem.co.jp/service/"|サポートメニューをクリックした際の移動先のURLを指定。|
 |HtmlContactUrl|例）"https://implem.co.jp/contact/"|お問合せメニューをクリックした際の移動先のURLを指定。|
 |DisplayLogoText|例)false|ロゴに隣接して表示する文字列の表示有無をtrue/falseで指定。|
+|SiteMenuHotSpan|例)30|サイト内のレコードの最終更新日時が本パラメータで指定した日数よりも古い場合、薄い文字色で表示。|
