@@ -57,3 +57,6 @@
 |KambanMinColumns|例)3|カンバンの列数の最小値を指定。|
 |KambanMaxColumns|例)50|カンバンの列数の最大値を指定。|
 |KambanColumns|例)10|カンバンの列数の規定値を指定。|
+|ImageLibPageSize|例)20|画像ライブラリのページ当たりの表示件数を指定。|
+|ImageLibPageSizeMin|例)10||
+|ImageLibPageSizeMax|例)200||
