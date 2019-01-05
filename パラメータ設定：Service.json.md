@@ -2,7 +2,7 @@
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
-|Name|例）"Implem.Pleasanter"|Pleasanterのサービスの名称を指定。この名称と同じ名前のデータベースに接続する。|
+|Name|例）"Implem.Pleasanter"|Pleasanterのサービスの名称を指定。この名称と同じ名前のデータベースに接続。|
 |TimeZoneDefault|例）"Tokyo Standard Time"|Pleasanterの既定のタイムゾーンを指定。|
 |DefaultPassword|例）"pleasanter"|インストール時に作成されるAdministratorの初期パスワードを指定。|
 |DefaultLanguage|例)"ja"|Pleasanterの規定の言語を指定。|
