@@ -16,3 +16,8 @@
 |HtmlContactUrl|例）"https://implem.co.jp/contact/"|お問合せメニューをクリックした際の移動先のURLを指定。|
 |DisplayLogoText|例)false|ロゴに隣接して表示する文字列の表示有無をtrue/falseで指定。|
 |SiteMenuHotSpan|例)30|サイト内のレコードの最終更新日時が本パラメータで指定した日数よりも古い場合、薄い文字色で表示。|
+|LimitWarning1|例)86400|現在時刻 - 期限の秒数が本パラメータの数値よりも小さい場合にlimit-warning1のスタイルで一覧画面上の期限を表示。|
+|limit-warning2|例)0|現在時刻 - 期限の秒数が本パラメータの数値よりも小さい場合にlimit-warning2のスタイルで一覧画面上の期限を表示。|
+|limit-warning3|例)-259200|現在時刻 - 期限の秒数が本パラメータの数値よりも小さい場合にlimit-warning2のスタイルで一覧画面上の期限を表示。|
+|DeleteTempOldThan|例)1440|CodeDefiner実行時に本パラメータで指定した分数よりも古いApp_Data\Temp配下のファイルを削除。|
+|DeleteHistoriesOldThan|例)1440|CodeDefiner実行時に本パラメータで指定した分数よりも古いApp_Data\Histories配下のファイルを削除。|
