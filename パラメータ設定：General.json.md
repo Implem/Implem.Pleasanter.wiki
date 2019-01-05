@@ -29,5 +29,8 @@
 |NearCompletionTimeAfterDaysMin|例)0|「期限が近い」の日数（後）の最小値を指定。|
 |NearCompletionTimeAfterDaysMax|例)30|「期限が近い」の日数（後）の最大値を指定。|
 |ImportMax|例)10000|CSVインポートのレコード数の上限を指定。0の場合には制限無し。|
+|GridPageSize|例)7|ページ当たりの表示件数の規定値を指定。|
+|GridPageSizeMin|例)0|ページ当たりの表示件数の最小値を指定。|
+|GridPageSizeMax|例)30|ページ当たりの表示件数の最大値を指定。|
 |SolutionBackupPath|"C:\\Projects\\Backups"|CodeDefinerによるソースコードのバックアップ先を指定。|
 |SolutionBackupExcludeDirectories|"\\Backups"|CodeDefinerによるソースコードのバックアップで除外するディレクトリを指定。|
