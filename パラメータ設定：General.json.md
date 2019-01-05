@@ -21,3 +21,10 @@
 |limit-warning3|例)-259200|現在時刻 - 期限の秒数が本パラメータの数値よりも小さい場合にlimit-warning2のスタイルで一覧画面上の期限を表示。|
 |DeleteTempOldThan|例)1440|CodeDefiner実行時に本パラメータで指定した分数よりも古いApp_Data\Temp配下のファイルを削除。|
 |DeleteHistoriesOldThan|例)1440|CodeDefiner実行時に本パラメータで指定した分数よりも古いApp_Data\Histories配下のファイルを削除。|
+|NearCompletionTimeBeforeDays|例)7|本パラメータで指定した日数よりも直近の期限を持つレコードを「期限が近い」チェックボックスでフィルタされる期限の日数の規定値を指定。|
+|NearCompletionTimeBeforeDays|例)7|「期限が近い」の日数（前）の規定値を指定。|
+|NearCompletionTimeBeforeDaysMin|例)0|「期限が近い」の日数（前）の最小値を指定。|
+|NearCompletionTimeBeforeDaysMax|例)30|「期限が近い」の日数（前）の最大値を指定。|
+|NearCompletionTimeAfterDays|例)7|「期限が近い」の日数（後）の規定値を指定。|
+|NearCompletionTimeAfterDaysMin|例)0|「期限が近い」の日数（後）の最小値を指定。|
+|NearCompletionTimeAfterDaysMax|例)30|「期限が近い」の日数（後）の最大値を指定。|
