@@ -28,3 +28,6 @@
 |NearCompletionTimeAfterDays|例)7|「期限が近い」の日数（後）の規定値を指定。|
 |NearCompletionTimeAfterDaysMin|例)0|「期限が近い」の日数（後）の最小値を指定。|
 |NearCompletionTimeAfterDaysMax|例)30|「期限が近い」の日数（後）の最大値を指定。|
+|ImportMax|例)10000|CSVインポートのレコード数の上限を指定。0の場合には制限無し。|
+|SolutionBackupPath|"C:\\Projects\\Backups"|CodeDefinerによるソースコードのバックアップ先を指定。|
+|SolutionBackupExcludeDirectories|"\\Backups,\\Histories,\\BinaryStorage,\\App_Data\\Logs,\\Temp,\\packages,\\bin,\\obj,\\PublishProfiles,\\BuildProcessTemplates,\\Parameters\\CustomDefinitions,\\Parameters\\ExtendedColumns"|CodeDefinerによるソースコードのバックアップで除外するディレクトリを指定。|
