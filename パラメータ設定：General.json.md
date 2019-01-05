@@ -32,5 +32,14 @@
 |GridPageSize|例)7|ページ当たりの表示件数の規定値を指定。|
 |GridPageSizeMin|例)0|ページ当たりの表示件数の最小値を指定。|
 |GridPageSizeMax|例)30|ページ当たりの表示件数の最大値を指定。|
-|SolutionBackupPath|"C:\\Projects\\Backups"|CodeDefinerによるソースコードのバックアップ先を指定。|
-|SolutionBackupExcludeDirectories|"\\Backups"|CodeDefinerによるソースコードのバックアップで除外するディレクトリを指定。|
+|SolutionBackupPath|例)"C:\\Projects\\Backups"|CodeDefinerによるソースコードのバックアップ先を指定。|
+|SolutionBackupExcludeDirectories|例)"\\Backups"|CodeDefinerによるソースコードのバックアップで除外するディレクトリを指定。|
+|SizeToUseTextArea|例)1024|本パラメータ以上の文字列長を持つ項目はTextAreaとして表示。|
+|CompletionCode|例)900|状況項目の値が本パラメータ以上の場合には完了レコードとする。|
+|WorkValueHeight|例)40|一覧画面上の作業量を示すSVGグラフ画像の高さを指定。|
+|WorkValueTextTop|例)13|一覧画面上の作業量を示すSVGグラフ上に表示するテキストの相対X座標を指定。|
+|ProgressRateWidth|例)50|一覧画面上の進捗率を示すSVGグラフ画像の幅を指定。|
+|ProgressRateHeight|例)40|一覧画面上の進捗率を示すSVGグラフ画像の各要素の高さを指定。|
+|ProgressRateTextTop|例)13|一覧画面上の進捗率を示すSVGグラフ上に表示するテキストの相対X座標を指定。|
+
+
