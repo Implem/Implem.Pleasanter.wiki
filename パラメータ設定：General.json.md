@@ -54,6 +54,10 @@
 |KambanMinColumns|例)3|カンバンの列数の最小値を指定。|
 |KambanMaxColumns|例)50|カンバンの列数の最大値を指定。|
 |KambanColumns|例)10|カンバンの列数の規定値を指定。|
-|ImageLibPageSize|例)20|画像ライブラリのページ当たりの表示件数を指定。|
-|ImageLibPageSizeMin|例)10||
-|ImageLibPageSizeMax|例)200||
+|ImageLibPageSize|例)20|画像ライブラリのページ当たりの表示件数の規定値を指定。|
+|ImageLibPageSizeMin|例)10|画像ライブラリのページ当たりの表示件数の最小値を指定。|
+|ImageLibPageSizeMax|例)200|画像ライブラリのページ当たりの表示件数の最大値を指定。|
+|ImageSizeRegular|例)460|サイト画像の標準サイズを指定。|
+|ImageSizeThumbnail|例)460|サイト画像のサムネイルのサイズを指定。|
+|ImageSizeIcon|例)460|サイト画像のアイコンのサイズを指定。|
+|ImageSizeLogo|例)460|ロゴ画像のサイズを指定。|
