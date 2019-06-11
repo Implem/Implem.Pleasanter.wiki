@@ -10,3 +10,6 @@
 |AllowedFrom|例）[ "support@example.com" ]|FixedFromがnull以外の場合に、AllowedFromに列挙されたメールアドレスに該当する場合には、FixedFromが使用されずログインユーザのメールアドレスがfromとなります。|
 |SupportFrom|例）"support@example.com"|サポート用メールアドレスを指定。|
 |InternalDomains|例）".example1.com,.example2.com"|メールの送信先ドメインを制限する場合には、ホワイトリストをカンマ区切りで指定。|
+
+メールの送信がうまくいかない場合には、下記のサポートツールで設定項目のテストを実施してください。
+https://github.com/Implem/Implem.Pleasanter/wiki/%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%83%84%E3%83%BC%E3%83%AB
