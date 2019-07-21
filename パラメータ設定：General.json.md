@@ -2,11 +2,11 @@
 
 |パラメータ名|値|説明|
 |:--|:--|:--|
-|HtmlTitle|例）"プリザンター"|HTMLヘッダに出力されるtitleの規定値を指定。|
 |HtmlHeadKeywords|例）"プリザンター,Webデータベース,OSS,フリー,ノンプログラミング,脱エクセル"|HTMLヘッダに出力されるkeywordsを指定。|
 |HtmlHeadDescription|例）"「顧客管理」も「営業支援」も「プロジェクト管理」もこれひとつで。ノンプログラミングで業務アプリを作成できるカンタン・便利なWebデータベース。"|HTMLに出力されるdescriptionを指定。|
 |HtmlHeadViewport|例）""|HTMLに出力されるviewportを指定。|
 |HtmlLogoText|例）"Pleasanter"|ロゴに隣接して表示する文字列を指定。|
+|HtmlPortalUrl|例）"https://pleasanter.net"|Pleasanter.netのURLを指定。|
 |HtmlUsageGuideUrl|例）"https://github.com/"|利用ガイドメニューをクリックした際の移動先のURLを指定。|
 |HtmlBlogUrl|例）"https://blog.implem.co.jp/"|ブログメニューをクリックした際の移動先のURLを指定。|
 |HtmlSupportUrl|例）"https://implem.co.jp/service/"|サポートメニューをクリックした際の移動先のURLを指定。|
