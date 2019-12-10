@@ -1,1 +1,1 @@
-プリザンターの使い方マニュアルは、[こちら](https://pleasanter.net/fs/publishes/418092/index)です。
+プリザンターの使い方は[こちら](https://pleasanter.net/fs/publishes/418092/index)です。
