@@ -1,1 +1,2 @@
-プリザンターの使い方は[こちら](https://pleasanter.net/fs/publishes/418092/index)です。
+プリザンターのユーザーマニュアルは移動しました。
+新しいユーザーマニュアルは[こちら](https://pleasanter.org/manual)です。
